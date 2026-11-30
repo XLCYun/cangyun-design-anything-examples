@@ -1,0 +1,21 @@
+{
+  "title": "Coastal Wetland Monitoring",
+  "style": "简洁的论文流程图",
+  "description": "用白底、衬线标题、细彩线与虚线分隔组织多阶段科研流程。输入卡片、影像拼接对照、地图图例和复飞反馈线让信息较多的图仍易于阅读。",
+  "author": "XLCYun（投稿），ImageGen 生成",
+  "license": "供 Design Anything 示例库公开展示和风格参考",
+  "images": [
+    {
+      "file": "images/coastal-wetland-monitoring.png",
+      "caption": "从航拍、影像拼接到栖息地制图与实地核验。样点与比例尺为示意。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arxiv.org/abs/2611.35062v1",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "credit": "Zoooo Team，论文图 2 用作风格参考。"
+    }
+  ],
+  "$schema": "../../../../schemas/example.schema.json"
+}
