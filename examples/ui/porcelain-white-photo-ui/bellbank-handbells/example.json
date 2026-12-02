@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "桥湾手铃团",
+  "description": "Bellbank 是一个虚构的社区手铃团。成员可以查看排练安排、预约借用铃组，并核对借用清单。暖瓷白背景衬托炭黑文字，明蓝、暖黄和淡紫点亮少数控件，照片呈现手铃、谱架和排练桌的真实质感。",
+  "style": "暖瓷白摄影界面",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "桥湾手铃团首页，排练桌摄影与下方两张信息卡连接排练和铃组借用。"
+    },
+    {
+      "file": "images/02-rehearsals.webp",
+      "caption": "排练预约周视图，以房间筛选和着色日程块呈现排练、取铃与归还安排。"
+    },
+    {
+      "file": "images/03-bell-sets.webp",
+      "caption": "铃组目录和借用详情，并排展示检索结果、Harbor Set 摄影与音域清单。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.takeagander.com/",
+      "title": "Gander",
+      "credit": "Gander。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

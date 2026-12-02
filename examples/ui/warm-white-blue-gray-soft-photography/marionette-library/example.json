@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "提线木偶剧本借阅与团体排练室预约",
+  "description": "虚构提线木偶图书馆的界面设计，涵盖首页、剧本目录和排练室预约。页面展示了从查询可借剧本到为剧团选择排练时段的操作。",
+  "style": "暖白与蓝灰界面，采用细线分隔、小圆角和柔光材质摄影",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页展示木偶工坊照片、剧本借阅入口和排练室空闲时段。"
+    },
+    {
+      "file": "images/02-script-catalog.webp",
+      "caption": "剧本目录提供搜索、人数与库存筛选，选中剧目后可查看可借册数并发起借阅。"
+    },
+    {
+      "file": "images/03-room-booking.webp",
+      "caption": "排练室预约页按日期列出各房间的时段，选定后可填写团体名称和人数。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/hikingpatrol",
+      "title": "Hiking Patrol",
+      "credit": "Hiking Patrol（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

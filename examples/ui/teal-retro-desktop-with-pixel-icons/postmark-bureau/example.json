@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "邮戳局：实体明信片交换与邮戳收藏",
+  "style": "蓝绿底色与像素图标的复古桌面工具风格",
+  "description": "三页桌面界面串起挑选明信片、填写邮寄地址和浏览邮戳收藏的日常操作。蓝绿底色、带凹凸边的灰色控件与纸白内容区，搭配保留纸缘和印墨颗粒的明信片及邮戳图像。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "从首页挑一张明信片寄出，查看收寄记录和最新收藏的邮戳。"
+    },
+    {
+      "file": "images/02-send.webp",
+      "caption": "填写收件地址，对照所选明信片，再继续寄送流程。"
+    },
+    {
+      "file": "images/03-album.webp",
+      "caption": "按地点筛选邮戳，查看完整印迹以及收藏日期。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://salstudio.co.uk/portfolio/pixel-os",
+      "title": "PixelOS",
+      "license": "未明确",
+      "credit": "SAL Studio。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

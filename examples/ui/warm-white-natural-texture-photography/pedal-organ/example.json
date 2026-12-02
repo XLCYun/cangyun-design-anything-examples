@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "脚踏簧风琴修复合作社",
+  "style": "暖白留白与自然材质摄影",
+  "description": "虚构的脚踏簧风琴修复合作社界面，包含首页、修复工单和送修登记。暖白与深橄榄色衬出旧木、风箱和簧片的纹理，细描边组织导航、工单和表单控件。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以一架胡桃木脚踏簧风琴介绍合作社，下方列出两件在修乐器。"
+    },
+    {
+      "file": "images/02-repairs.webp",
+      "caption": "修复工单页提供搜索和阶段筛选，右侧显示选中工单的风箱照片与摘要。"
+    },
+    {
+      "file": "images/03-intake.webp",
+      "caption": "送修登记页收集乐器资料和修复需求，右侧用铭牌近照示范取景。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/samara",
+      "title": "Samara",
+      "credit": "Samara（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

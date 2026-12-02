@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "弹珠轨道赛报名与赛程查询",
+  "description": "虚构赛事 Marble Meet 的三页界面。首页介绍两条赛道与余位，赛程页按日期和组别查找场次，报名页呈现参赛者资料、赛道选择与报名摘要。",
+  "style": "高饱和色块与波普海报",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页用朱红轨道插画与糖粉色报名区介绍赛事，下方列出两条赛道及剩余名额。"
+    },
+    {
+      "file": "images/02-schedule.webp",
+      "caption": "赛程页在表格上方放置日期与组别筛选，右栏展示当日赛道和报名入口。"
+    },
+    {
+      "file": "images/03-register.webp",
+      "caption": "报名页左侧填写资料并选择赛道，右侧汇总选定场次、组别和余位。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/fineacts",
+      "title": "Fine Acts",
+      "credit": "Fine Acts。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

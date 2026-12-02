@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "溪垄羊毛站",
+  "description": "为虚构的近郊牧场羊毛交货站设计桌面网站，方便牧场主查分级、约时段。用浅黄绿底、收紧字距的墨黑标题、纪实摄影和直角控件，让现场质感与业务信息各有清楚的版面。",
+  "style": "酸绿编辑风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "溪垄羊毛站首页，展示春剪羊毛的分拣近照和两项交货入口。"
+    },
+    {
+      "file": "images/02-grades.webp",
+      "caption": "分级参考页，以对照表和区间图显示三档羊毛纤维的直径范围。"
+    },
+    {
+      "file": "images/03-booking.webp",
+      "caption": "交货预约页，选定日期和时段后可核对羊毛批次并继续。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/re-public",
+      "title": "Re-public",
+      "credit": "Re-public。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

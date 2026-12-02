@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "街头棋桌共管与棋局配对",
+  "style": "拼贴与剪贴簿",
+  "description": "面向居民和志愿者的街头棋桌服务。用错落的纪实照片、书刊式排印和浅色界面呈现棋桌地点、棋局邀约与照料日程。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "两张不同尺度的照片介绍街头棋桌，下方表格列出当天的首场棋局。"
+    },
+    {
+      "file": "images/02-match.webp",
+      "caption": "左侧按水平和时段筛选，右侧在棋钟照片下列出可报名的棋局。"
+    },
+    {
+      "file": "images/03-stewardship.webp",
+      "caption": "志愿者可以查看当日值班表，在棋子收纳盒照片下认领照料任务。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/nothing-products-phone-4a",
+      "title": "Nothing Phone (4a)",
+      "license": "未明确",
+      "credit": "Nothing（发布方）。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

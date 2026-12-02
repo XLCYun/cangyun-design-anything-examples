@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "光谱果园夜访",
+  "description": "虚构的夜行多光谱果园平台，包含品种浏览、波段影像对照和夜访预约。夜蓝底色与圆角图框衬托果实微距，果蜜黄标出主要操作和当前选项，青绿实线与淡紫虚线区分观测波段。",
+  "style": "深色摄影与彩色数据标注",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "夜行果园首页以挂着水珠的梨果近摄开场，下方展示梨、李子与樱桃。"
+    },
+    {
+      "file": "images/02-compare.webp",
+      "caption": "拖动分割线可对照梨叶的可见光和近红外伪彩影像，右侧曲线呈现反射率随波长的变化。"
+    },
+    {
+      "file": "images/03-booking.webp",
+      "caption": "访客选择夜访日期、时段和人数，并在右侧查看预约摘要与总价。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/procreate",
+      "title": "Procreate",
+      "credit": "Procreate（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

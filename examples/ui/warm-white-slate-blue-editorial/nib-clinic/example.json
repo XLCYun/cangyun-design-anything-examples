@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "古董钢笔笔尖修整与服务预约",
+  "description": "虚构的笔尖工作室网站，包含工作室首页、服务比较和预约选时三页。从一张笔尖微距照片进入服务，再用价目表、用时图和预约摘要完成选择。",
+  "style": "暖白与板岩蓝搭配，细衬线标题、材质近摄和直角控件构成出版物式排版。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页将古董金色笔尖的近摄与预约入口并列，下方列出三项服务和价格。"
+    },
+    {
+      "file": "images/02-services.webp",
+      "caption": "服务页用筛选项、价目表和横向条形图比较项目，并以线描图标注笔尖结构。"
+    },
+    {
+      "file": "images/03-appointment.webp",
+      "caption": "预约页展示选中的服务、日期和时段，右侧摘要列出预计用时与费用。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.non-standardworld.co.jp/en/27202/",
+      "title": "Rituals — Amsterdam Collection",
+      "license": "未明确",
+      "credit": "non-standard world, Inc.。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

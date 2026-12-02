@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "音盒修复工房",
+  "description": "用暖白、墨黑、细分隔线和紧凑的无衬线字排版，结合机械音乐盒机芯特写，呈现修复服务、检定报告和工位预约。报告用炭黑底和少量灰蓝突出音准数据。",
+  "style": "暖纸墨黑",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "工房首页，介绍机械音乐盒修复服务"
+    },
+    {
+      "file": "images/02-tuning-report.webp",
+      "caption": "音准报告，查看修复前后的音分偏差"
+    },
+    {
+      "file": "images/03-book-a-bench.webp",
+      "caption": "工位预约，选择日期、时段并填写邮箱"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.awwwards.com/sites/neutra-vdl",
+      "title": "Neutra VDL Studio & Residences",
+      "credit": "MOUTHWASH Studio、Jason Bradley。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "折叠星幕",
+  "description": "Folded Sky 为学校和社区提供移动充气天象厅。访客可以了解节目、选择场次，再登记团体人数。界面借鉴纸白底、墨黑文字、直角控件、统一网格和克制的灰黄选中态，以带有织物和场馆质感的纪实照片呈现观影现场。",
+  "style": "纸白编辑风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页并排呈现社区场馆里的充气天象厅和馆内观影场景。"
+    },
+    {
+      "file": "images/02-booking.webp",
+      "caption": "预约页展示日期、可选场次、人数和本次预约摘要。"
+    },
+    {
+      "file": "images/03-programs.webp",
+      "caption": "节目页在目录旁展开月面观影课程和入场说明。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/bedow",
+      "title": "Bedow",
+      "credit": "Bedow。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

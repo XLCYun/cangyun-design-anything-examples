@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Quiet Mile｜城际夜班客车座位预订",
+  "description": "虚构的城际夜班客车预订界面。乘客可以查找从西雅图到波特兰的班次，比较跨午夜的到达时间和票价，再在座位图上选择靠窗座位。",
+  "style": "极简留白、雾青色面与自然光摄影。米白背景、细灰绿分隔线和深墨绿衬线标题贯穿三页，深青用于关键操作和选中状态。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "查找班次。左侧填写路线、出发日和乘客人数，右侧透过车窗看到清晨水岸。"
+    },
+    {
+      "file": "images/02-departures.webp",
+      "caption": "比较三个夜间班次。浅青色突出已选班次，每个到达时刻都标明次日日期。"
+    },
+    {
+      "file": "images/03-seats.webp",
+      "caption": "在车厢座位图中选中靠窗的 4A，再核对路线、时间和总价。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.m-hand.co.jp/tokyo/works/6981/",
+      "title": "SuQ Cha",
+      "license": "未明确",
+      "credit": "M-HAND。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

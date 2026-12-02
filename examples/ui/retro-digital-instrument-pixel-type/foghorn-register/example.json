@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "雾号档案",
+  "description": "虚构的港口雾号历史声音档案，供读者浏览、筛选和试听历年录音。炭黑底、单色方像素标题和冷青控制状态呼应早期数字仪器，浅色表格与档案卡为密集字段提供清晰的阅读区。",
+  "style": "复古数字仪器与像素排版",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "雾中的北堤引出档案首页，访客可以直接试听录音节选，或浏览录音目录。"
+    },
+    {
+      "file": "images/02-catalogue.webp",
+      "caption": "按地点和年代筛选录音，在目录表中核对档号、年份与时长。"
+    },
+    {
+      "file": "images/03-recording.webp",
+      "caption": "沿时间轴试听 1958 年的 North Mole 雾号，并查看原始介质和使用权。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/sadok-cervantes/50596/",
+      "title": "Sadok Cervantes — Portfolio",
+      "credit": "Sadok Cervantes。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

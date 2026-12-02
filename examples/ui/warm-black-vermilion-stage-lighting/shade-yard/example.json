@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "广场借荫",
+  "description": "Shade Yard 是面向公共广场活动组织者的虚构遮阳棚租赁服务。用暖黑和焦褐衬出深朱红棚体，以琥珀侧光勾勒喷涂金属和织物，配烟灰玻璃控件与暖白几何字。",
+  "style": "暖黑朱红舞台光",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "租赁首页以高位俯视的朱红遮阳棚示范广场布置，并提供浏览套件入口。"
+    },
+    {
+      "file": "images/02-catalog.webp",
+      "caption": "套件目录让活动组织者按覆盖面积筛选，并比较三款遮阳棚的尺寸和日租价。"
+    },
+    {
+      "file": "images/03-kit-detail.webp",
+      "caption": "Bayleaf 套件详情标出棚面夹件与配重，集中办理日期、数量和安装选项。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/interactive-3d-locker-room/50499/",
+      "title": "Interactive 3D Locker Room",
+      "credit": "SCREENAGERS。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

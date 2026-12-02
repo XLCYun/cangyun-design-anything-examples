@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "月影观测课程与预约",
+  "description": "虚构社区观测站 Moon Meridian 的三页界面，从认识观测站、查看月影观测课程到选择场次并填写预约信息。",
+  "style": "冷灰极简与工作室静物摄影",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "观测站首页以银色折射望远镜为主视觉，列出近期可预约的场次。"
+    },
+    {
+      "file": "images/02-course.webp",
+      "caption": "课程详情介绍月面明暗分界线、环形山边缘和阴影记录，并提供下一场课程入口。"
+    },
+    {
+      "file": "images/03-sessions.webp",
+      "caption": "场次预约页显示日期、时间和余位，访客可选择场次、调整人数并填写邮箱。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/sigma-global-bf",
+      "title": "SIGMA BF",
+      "credit": "SIGMA（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

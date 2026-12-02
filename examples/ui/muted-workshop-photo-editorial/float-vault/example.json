@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "街区游行彩车道具租借场",
+  "description": "Float Vault 是虚构的街区公共道具租借场。首页展示彩车道具和可借状态，详情页提供规格、抬运条件和组装图，档期页帮助街坊选定取件和归还时间。",
+  "style": "低饱和工坊摄影与编辑式排版",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页用车间实物照展示彩车鹭鸟，并列出芦苇拱门和帆布钟的可借状态。"
+    },
+    {
+      "file": "images/02-prop-details.webp",
+      "caption": "道具详情页列出彩车鹭鸟的长度、重量、部件数量以及抬运要求，并用工艺特写和线图标注组装部位。"
+    },
+    {
+      "file": "images/03-booking.webp",
+      "caption": "借用档期页提供日期和时段选择，右栏汇总道具、取还时间及交接地点。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/ruslanbaginskiy",
+      "title": "Ruslan Baginskiy",
+      "credit": "Ruslan Baginskiy（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "末班失物站",
+  "description": "Afterline Desk 是一处虚构的夜班铁路失物服务站。旅客可按车站查找物品，核对登记信息后预约领取。三页沿用暖灰纸纹、紧凑的高反差衬线标题和灰褐细线，用直角控件与少量铁锈橙提示操作状态。",
+  "style": "暖纸窄衬线",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "末班失物站首页提供物品和车站检索，下方列出最近登记的失物。"
+    },
+    {
+      "file": "images/02-found-items.webp",
+      "caption": "失物目录在左侧集中筛选条件，在右侧呈现可排序、可分页的登记清单。"
+    },
+    {
+      "file": "images/03-book-pickup.webp",
+      "caption": "领取预约页供旅客选择到站时段、填写物品特征，并核对领取地点。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.niccolomiranda.com/",
+      "title": "The Paper Portfolio",
+      "credit": "Niccolò Miranda。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

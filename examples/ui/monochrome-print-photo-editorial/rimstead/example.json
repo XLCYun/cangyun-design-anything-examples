@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "轮径工房",
+  "description": "Rimstead 是一家虚构的手动轮椅试轮工房。访客可以查看店内备好的车轮、比较试用样件并预约到店。界面借鉴纸刊的编排方式，用紧凑的粗体标题、疏朗的衬线正文、细分隔线和纪实照片组织信息，以淡黄色标记选中项。",
+  "style": "黑白纸刊风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "轮径工房首页，左侧介绍到店试轮，右侧记录访客在工房查看手动轮椅后轮。"
+    },
+    {
+      "file": "images/02-wheel-sets.webp",
+      "caption": "试轮目录，用尺寸筛选和三行对照表查看在店样件，右侧展示所选后轮。"
+    },
+    {
+      "file": "images/03-booking.webp",
+      "caption": "到店预约，左侧填写访客信息和到店时间，右侧核对试用样件与到店信息。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/thisispam",
+      "title": "PAM",
+      "credit": "PAM。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

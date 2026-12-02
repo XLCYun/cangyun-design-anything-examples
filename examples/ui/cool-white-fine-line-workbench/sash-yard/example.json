@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "旧木窗周转站",
+  "description": "Sash Yard 是一座虚构的旧木窗周转站。仓管员按库位存放回收的窗框，并为翻修项目挑选能装进现有洞口的窗框。界面以哑光白、冷浅灰和细描边划分工作区，用青绿标记当前库位和可用结果。",
+  "style": "冷白细线工作台",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "在六格货架图中查看 B2 库位，并确认今天哪些窗框已经归库。"
+    },
+    {
+      "file": "images/02-stock.webp",
+      "caption": "按批次、木种和库位筛查库存，对照外框尺寸、数量和可用状态。"
+    },
+    {
+      "file": "images/03-fit.webp",
+      "caption": "对照洞口和外框尺寸，为北侧附楼选择余量合适的旧木窗。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.saasframe.io/examples/medusa-cloud-projects",
+      "title": "Medusa Cloud",
+      "credit": "Medusa（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

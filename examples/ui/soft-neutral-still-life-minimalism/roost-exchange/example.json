@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "城区野鸟救护转运与志愿者排班",
+  "description": "城区野鸟救护协作界面。总览显示当天的转运和下一个驾驶班次，转运页提供拾取地点、交接时间和路线，周排班页显示可接班次及关联转运。",
+  "style": "极简留白与静物",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "救护总览显示当天的两项转运和即将开始的驾驶班次。"
+    },
+    {
+      "file": "images/02-transfers.webp",
+      "caption": "转运页显示麻雀的拾取和交接时间、当班驾驶员及两站路线。"
+    },
+    {
+      "file": "images/03-shifts.webp",
+      "caption": "周排班显示两个岗位的空班，右侧列出选中班次及关联转运。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/otherkind",
+      "title": "Otherkind",
+      "license": "未明确",
+      "credit": "Otherkind。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

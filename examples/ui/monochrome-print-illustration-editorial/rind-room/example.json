@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "周末奶酪试吃",
+  "description": "RIND ROOM 是虚构的社区奶酪试吃活动。网站提供当周活动介绍、场次预约和数字试吃卡，以粉白底、窄体粗标题、衬线正文和有颗粒感的静物插画建立统一的纸刊质感。",
+  "style": "黑白纸刊风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "活动首页以炭笔奶酪静物和窄体标题引出本周试吃，访客可预约场次或查看试吃卡。"
+    },
+    {
+      "file": "images/02-booking.webp",
+      "caption": "场次预约页显示三个时间段的余位，并提供联系人表单和预约摘要。"
+    },
+    {
+      "file": "images/03-tasting-card.webp",
+      "caption": "数字试吃卡展示 Comté 的奶酪切面、三项风味强度和试吃笔记。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/shutabug/50627/",
+      "title": "Shutabug",
+      "credit": "The Blackpepper Studio（TBP）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

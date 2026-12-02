@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "旋转木马维修配件互助目录",
+  "description": "面向乡镇游乐园的虚构配件互助目录。园区可以从首页浏览新上架的配件，在目录中按分类和库存筛选，再查看配件规格、联系园区并了解自取方式。",
+  "style": "高饱和色块与波普实物摄影",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页的钴蓝工作台上摆着旧木马头，下方列出三件邻近园区新上架的配件。"
+    },
+    {
+      "file": "images/02-parts.webp",
+      "caption": "配件目录把分类与库存筛选集中在浅粉侧栏，库存表逐项列出园区、状态与数量。"
+    },
+    {
+      "file": "images/03-part-detail.webp",
+      "caption": "黄铜杆套详情展示磨损和锁紧螺丝，并列出规格、库存和园区自取信息。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/otherway",
+      "title": "Otherway",
+      "credit": "Otherway。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

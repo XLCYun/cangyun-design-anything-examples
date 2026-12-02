@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "经线地图修复室",
+  "description": "虚构的古地图纸张修复室，供访客了解折痕修补和预约工作台参观。界面以近黑底、炭灰平面和浅灰字为主，用少量紫色标记操作和选中状态。古地图纤维、磨砂支撑板和冷色透光边缘出现在三处原创 3D 场景里。",
+  "style": "暗紫低光实验风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "斜俯视图呈现古地图、破损折痕和承托板，右侧进入工序演示。"
+    },
+    {
+      "file": "images/02-crease-repair.webp",
+      "caption": "从工作台高度查看折痕、修补纤维与支撑板，同时浏览工序与材料。"
+    },
+    {
+      "file": "images/03-book-a-visit.webp",
+      "caption": "选日期和场次，右侧从正上方查看参观所用的地图修复工作台。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/unicorn",
+      "title": "Unicorn Studio",
+      "credit": "Unicorn Studio（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

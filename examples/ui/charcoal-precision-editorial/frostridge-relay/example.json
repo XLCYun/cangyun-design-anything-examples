@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "霜脊雪鞋接力",
+  "description": "一场虚构的冬季雪鞋接力赛，四名队员跑完 12 公里。网站提供赛事概览、路线手册和队伍报名。近黑底色、炭灰表面与细描边延续简报的冷静质感，衬线大标题带出赛事专题的层次，琥珀色标记路线，紫色标记表单焦点。",
+  "style": "炭黑精密主义",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "赛事首页将赛事日期与报名操作集中在页首，通栏雪鞋照片下方展示赛制和两个主要入口。"
+    },
+    {
+      "file": "images/02-course.webp",
+      "caption": "路线手册并列呈现等高线地图、海拔剖面与分段里程，方便赛前查看路线。"
+    },
+    {
+      "file": "images/03-entry.webp",
+      "caption": "队伍报名页显示当前步骤、队长资料和费用摘要，底部按钮通向队员信息。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/resend",
+      "title": "Resend",
+      "credit": "Resend（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

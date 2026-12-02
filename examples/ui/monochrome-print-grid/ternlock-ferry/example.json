@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "燕闸渡口",
+  "description": "为虚构的公共钢缆渡口设计乘船服务网站。近白底、墨黑无衬线字和细直线组织信息，少量黄绿标示预约操作和选中状态。照片保留河面、金属与木材的自然色泽。",
+  "style": "黑白印刷风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "燕闸渡口首页，横幅照片展示渡船，页内提供航线信息和预约入口。"
+    },
+    {
+      "file": "images/02-booking.webp",
+      "caption": "预约页，乘客可选择日期、人数和班次，并预览票价。"
+    },
+    {
+      "file": "images/03-route.webp",
+      "caption": "航线页，码头示意图、客流柱图和折叠问答帮助乘客规划行程。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://kunsthausbaselland.ch/en",
+      "title": "Kunsthaus Baselland",
+      "credit": "Kunsthaus Baselland（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

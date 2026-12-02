@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "触觉桌游借阅与体验场次",
+  "description": "为虚构的社区桌游馆设计的三页桌面界面。访客可以认识触觉桌游，按凸点、凹槽或缺口筛选馆藏，并预约有工作人员带领的体验场次。",
+  "style": "几何排版与触觉材质特写",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以凸点木骰和压纹卡片的近景介绍桌游馆，提供馆藏与体验场次入口。"
+    },
+    {
+      "file": "images/02-collection.webp",
+      "caption": "馆藏页按触觉特征筛选桌游，显示可借数量和候补入口。"
+    },
+    {
+      "file": "images/03-sessions.webp",
+      "caption": "场次页在通栏时段表下展示所选场次的详情、人数步进器和预约入口。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/eps51",
+      "title": "Eps51",
+      "credit": "Eps51。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

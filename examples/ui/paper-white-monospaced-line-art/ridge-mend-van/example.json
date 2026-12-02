@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "岭线缝补车",
+  "description": "Ridge Stitch 是一辆在虚构高原村镇巡回修补衣物的服务车。居民可以查看停靠日程，也可以凭取件号查询排队进度。界面借鉴纸白底、等宽排版和细线印刷图的视觉风格，以鲜橙突出主要操作，用少量黄、蓝区分状态和链接。",
+  "style": "纸白等宽线稿",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "岭线缝补车首页以修补车侧视线稿、下一站卡片和查站入口介绍巡回服务。"
+    },
+    {
+      "file": "images/02-stops.webp",
+      "caption": "停靠日程支持按月份、村镇和剩余名额筛选，并列展示到站日期和接单时段。"
+    },
+    {
+      "file": "images/03-pickup.webp",
+      "caption": "领取排队页凭取件号显示前方人数、当前叫号、领取地点和截止时间。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/planetscale",
+      "title": "PlanetScale",
+      "credit": "PlanetScale（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

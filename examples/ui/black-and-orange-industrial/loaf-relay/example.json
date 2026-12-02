@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "邻里面包接力",
+  "description": "虚构的社区面包捐赠项目 Loaf Relay 将烘焙门店当日余量按接收容量分给社区厨房。界面采用近黑底色、细灰线和少量暖橙，以紧凑控件、整齐的数字列和统一网格组织每日交接。",
+  "style": "近黑暖橙工程风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "交接首页汇集当日待分配的面包批次与下一场接收安排。"
+    },
+    {
+      "file": "images/02-allocation.webp",
+      "caption": "批次分配页在三家厨房的接收容量内分完 48 件杂粮面包。"
+    },
+    {
+      "file": "images/03-weekly-report.webp",
+      "caption": "捐赠周报按日展示当周送达的 248 件面包，并标出件数最高的一天。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/axiom",
+      "title": "Axiom",
+      "credit": "Axiom（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

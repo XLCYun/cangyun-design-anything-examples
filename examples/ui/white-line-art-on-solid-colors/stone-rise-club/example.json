@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "石阶步行社",
+  "description": "虚构的城市健走俱乐部。会员可以按台阶数量挑选路线，在周末集体步行前完成签到。三页分别使用灰蓝、鲜紫和灰棕纯色底，以白色细线、舒展的无衬线字体和手绘石阶串联。",
+  "style": "纯色底白线手绘",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "石阶步行社首页，灰蓝底上的四级石阶剖面与本周活动卡。"
+    },
+    {
+      "file": "images/02-routes.webp",
+      "caption": "城市石阶路线目录，鲜紫底上的路线筛选、里程表和标高剖面。"
+    },
+    {
+      "file": "images/03-check-in.webp",
+      "caption": "北台阶活动签到页，灰棕底上的集合地点票与签到表单。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/gianluca-boccia/50363/",
+      "title": "Gianluca Boccia — Still Drawing",
+      "credit": "Gianluca Boccia。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "港湾桌游赛",
+  "description": "虚构的燧石港城市桌游赛。玩家可以从赛事总览查看当天的赛程，按桌位图挑选空桌位，再提交单人报名。近黑底、低反差线框和等宽读数带来工业仪表的质感，少量青绿标出可报名轮次、当前桌位和主操作。",
+  "style": "暗色工业仪表",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "港湾桌游赛总览。查看当天赛程和第二轮各桌的剩余座位。"
+    },
+    {
+      "file": "images/02-seating.webp",
+      "caption": "第二轮桌位图。已选 A04 桌，该桌还有两个空位。"
+    },
+    {
+      "file": "images/03-registration.webp",
+      "caption": "A04 桌报名表。填写玩家信息后可核对桌号和开赛时间。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/oxide",
+      "title": "Oxide Computer Company",
+      "credit": "Oxide Computer Company（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

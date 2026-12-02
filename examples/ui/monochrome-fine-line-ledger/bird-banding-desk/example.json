@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "候鸟环志站",
+  "description": "为候鸟环志站志愿者设计三张桌面界面，分别查看当天的放归队列、补录一条放归记录、核对各规格脚环余量。以白面浅灰细线组织信息，近黑标出主操作，冷绿标出已放归记录和可用脚环。",
+  "style": "黑白细线台账",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "当日台账展示待放归队列和午后交接事项。"
+    },
+    {
+      "file": "images/02-release-record.webp",
+      "caption": "放归登记单集中填写环号、鸟种、地点、时间和放归结果。"
+    },
+    {
+      "file": "images/03-ring-inventory.webp",
+      "caption": "脚环余量页按规格核对可用、已领和合计数量。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.saasframe.io/examples/chunkify-live-video-analytics",
+      "title": "Chunkify",
+      "credit": "Chunkify（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}
