@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Pocket Bench 城市长椅认养",
+  "style": "钴蓝色块与单墨半调",
+  "description": "虚构的城市公园长椅认养与铭牌捐赠服务。三张界面依次呈现认养介绍、长椅查找和铭牌编辑，以纸白底、钴蓝衬线标题、浅色分区和半调照片形成清晰的层级。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页用 Riverside Walk 的河畔长椅介绍认养服务，并展示认养的三个步骤。"
+    },
+    {
+      "file": "images/02-find-a-bench.webp",
+      "caption": "查找页同时呈现结果列表和地图，已选中 Eastbank Park 的 Riverside Walk 长椅。"
+    },
+    {
+      "file": "images/03-dedication.webp",
+      "caption": "铭牌页为 Riverside Walk 长椅填写献词，右侧预览写给 June Ellis 的铭牌。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://gr8rstudio.com/work/atlas",
+      "title": "Atlas",
+      "credit": "Gr8r Studio。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

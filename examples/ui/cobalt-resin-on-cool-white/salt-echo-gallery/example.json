@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "盐声回廊",
+  "description": "虚构的地下盐穴聆听导览与预约网站。宽体深钴蓝字立在大面积冷白之上，半透明蓝色树脂用盐粒质感、青色薄光与极少的粉紫折射表现回声。",
+  "style": "冷白钴蓝树脂",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "导览首页。冷白背景托起蓝色树脂折带，下方三个入口引向不同的聆听点。"
+    },
+    {
+      "file": "images/02-listening-route.webp",
+      "caption": "聆听路线。斜俯视树脂通道标出三个停靠点，回声曲线与试听控件放在模型下方。"
+    },
+    {
+      "file": "images/03-book-a-tour.webp",
+      "caption": "预约导览。左侧选择日期、时段与人数，右侧的盐晶薄片和明细卡显示导览摘要。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/snowflake/50211/",
+      "title": "SNOWFLAKE",
+      "credit": "PRISM。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

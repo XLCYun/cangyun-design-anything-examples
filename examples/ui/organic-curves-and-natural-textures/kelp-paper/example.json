@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "海藻纤维纸样研究与样本寄送",
+  "style": "有机曲线与自然质感",
+  "description": "虚构材料工作室 Kelp Paper 的桌面界面。以深橄榄底、奶油色文字和侧光微距照片呈现海藻纤维纸样，支持对比触感、海藻占比与克重，并申请寄送两张纸样。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "工作室首页。右侧微距展示粗纹纸面的纤维和纸边，左侧可进入纸样图录或申请寄送。"
+    },
+    {
+      "file": "images/02-material-library.webp",
+      "caption": "纸样图录按编号展示三种样本，可按触感筛选，并对比海藻占比和克重。"
+    },
+    {
+      "file": "images/03-sample-delivery.webp",
+      "caption": "寄送页将收件信息与包裹清单并列呈现，示例包裹包含 Tide Press 和 Cove Blend 各一张。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/casa-momo/50388/",
+      "title": "Casa Momo",
+      "credit": "Lucas Roßmann。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

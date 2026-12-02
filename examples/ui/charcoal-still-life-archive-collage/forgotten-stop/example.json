@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "遗落站：地铁遗落物小型博物馆",
+  "description": "用档案静物摄影和简洁展签呈现地铁遗落物。三张界面依次展示以毛线手套引入的首页、可按站点和材质筛选的馆藏登记表，以及展示整物和袖口细节的展品页。",
+  "style": "静物摄影拼贴与档案展签，采用炭灰、银灰和暖白，局部用琥珀黄标记操作与选中状态。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以一只磨损的毛线手套引出展览，下方并列展示剪角纸票和备用钥匙。"
+    },
+    {
+      "file": "images/02-collection.webp",
+      "caption": "馆藏登记表列出三件遗落物的照片、发现站点、材质和编号，左侧提供搜索和筛选。"
+    },
+    {
+      "file": "images/03-wool-glove.webp",
+      "caption": "展品页展示毛线手套全貌和袖口细节，右侧展签记录发现站点、线路与材质。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/opalcamera",
+      "title": "The Table — Opal",
+      "credit": "Opal（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

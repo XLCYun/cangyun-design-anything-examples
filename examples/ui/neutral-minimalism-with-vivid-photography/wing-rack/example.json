@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "侧幕衣橱",
+  "description": "侧幕衣橱（Wing Rack）供社区剧团预约、借用和交接共享戏服。三页以哑光暖灰、粗体无衬线字和统一的圆角组件建立秩序，用靛蓝织物、橙红配件和少量黄绿色状态点区分视觉重点。",
+  "style": "灰白极简与高饱和实拍",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "靛蓝戏服在橙红幕布前亮相，首页同时提供可借服装与当日归还入口。"
+    },
+    {
+      "file": "images/02-loans.webp",
+      "caption": "借用档案将状态筛选、搜索和归还日期集中在同一张明细表中。"
+    },
+    {
+      "file": "images/03-return.webp",
+      "caption": "归还登记在左栏确认配件与衣况，右栏核对借单和服装。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/goodface",
+      "title": "Goodface",
+      "credit": "Goodface。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "货运自行车车队配送台",
+  "description": "虚构的货运自行车车队配送台，展示订单调度、路线编辑与车辆预约三个操作场景。以墨黑和暖白区隔工作区，用电光黄绿突出主操作、选中态和路线数据，借直角网格、粗紧标题与等宽数字组织高密度信息。",
+  "style": "Y2K 街机配色与硬边网格",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "配送首页并排展示当日订单与出车波次，下一班的时间和线路位于图表下方。"
+    },
+    {
+      "file": "images/02-route-builder.webp",
+      "caption": "路线编辑页用编号将停靠顺序对应到地图，并以黄绿线显示车辆的过桥路线。"
+    },
+    {
+      "file": "images/03-bike-reservation.webp",
+      "caption": "车辆预约页用侧视线图比较三种货运自行车，下方表单可指定骑手和取车时间。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/chande-bootcamp-2026/50426/",
+      "title": "Chande Bootcamp 2026",
+      "credit": "Kaixa Pham。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

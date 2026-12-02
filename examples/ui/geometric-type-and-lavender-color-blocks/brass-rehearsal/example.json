@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "市民铜管乐团排练排班",
+  "description": "三页露天排练界面，展示即将开始的排练、各场次的时间地点与准备事项，并按声部呈现团员的出席确认情况。",
+  "style": "几何无衬线大字搭配暖白、淡紫和墨黑色块，以黄绿色强调操作和选中状态。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页用大号插画和深色信息卡突出下一场露天排练，下方列出后续两场。"
+    },
+    {
+      "file": "images/02-schedule.webp",
+      "caption": "排班页依日期列出排练，右侧显示选中场次的地点、准备事项和日历入口。"
+    },
+    {
+      "file": "images/03-players.webp",
+      "caption": "成员页提供搜索和声部筛选，右侧用横向条形图汇总各声部的出席确认情况。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/fixel-macpaw",
+      "title": "Fixel Font",
+      "credit": "MacPaw、AlfaBravo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

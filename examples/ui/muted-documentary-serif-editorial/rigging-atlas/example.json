@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "舞台吊景与幕布技术档案",
+  "description": "虚构的剧场技术档案，以舞台主幕串联现场摄影、记录检索和尺寸图档。",
+  "style": "低饱和纪实摄影与衬线编辑排版",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以侧台拍摄的主幕全景介绍档案，下方提供幕布分类与主幕图档入口。"
+    },
+    {
+      "file": "images/02-records.webp",
+      "caption": "检索页提供搜索和类型筛选，选中主幕后可预览布料缝边和金属眼扣。"
+    },
+    {
+      "file": "images/03-drawing.webp",
+      "caption": "图档页将主幕正立面、尺寸与材质字段并排呈现，辅以棉绒表面近照。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/roa-hiking",
+      "title": "ROA",
+      "credit": "ROA（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

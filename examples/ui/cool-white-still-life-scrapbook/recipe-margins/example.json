@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Recipe Margins：旧食谱多语种口述档案",
+  "description": "一个收藏家传手写食谱和多语种录音的虚构档案。首页展示杏子果酱食谱，档案页按语言检索，详情页提供录音播放和逐字稿语言切换。",
+  "style": "冷白底与剪贴簿式静物摄影",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以错列排版展示手写杏子果酱卡，杏子和茶匙放在浅色亚麻布上。"
+    },
+    {
+      "file": "images/02-archive.webp",
+      "caption": "档案页可按录音语言筛选，表格列出四张食谱卡的讲述者和录音时长。"
+    },
+    {
+      "file": "images/03-recipe.webp",
+      "caption": "详情页并排展示圈注为 1978 年的食谱卡、西语录音播放器与带时间戳的逐字稿。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/antonandirene",
+      "title": "Anton & Irene",
+      "credit": "Anton & Irene。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

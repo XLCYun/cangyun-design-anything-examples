@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "巡岩标本箱",
+  "description": "为巡回地质课设计一套虚构的标本箱借还与验收界面。哑光石墨底、细分隔线与紧凑排版便于教师快速核对箱号、归还站点和标本格位。电蓝集中用于当前任务和主操作。",
+  "style": "电蓝石墨工作台",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "巡回工作台汇集每日交接箱数和最近的归还站点。"
+    },
+    {
+      "file": "images/02-loan-board.webp",
+      "caption": "借还看板按备箱、在校借用、待验收三个阶段排列标本箱。"
+    },
+    {
+      "file": "images/03-kit-inspection.webp",
+      "caption": "逐格验收 RK-04，复检 A2 格的石英样品。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.saasframe.io/examples/attio-companies-table",
+      "title": "Attio",
+      "credit": "Attio（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

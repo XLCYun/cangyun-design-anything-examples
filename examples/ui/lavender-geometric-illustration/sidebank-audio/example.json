@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "岸音档案",
+  "description": "为广播剧和小剧场采集并授权运河沿线的环境录音。以暖白衬托紫色标题和细线控件，用平涂几何插画描绘水闸、堤岸和拖船。",
+  "style": "暖白与薰衣草紫",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "岸音档案首页以一幅手绘水闸图呈现运河采音环境，下方提供主推录音和分类入口。"
+    },
+    {
+      "file": "images/02-library.webp",
+      "caption": "资料库支持按场景和时长查找录音，列表提供试听、采音地点与可申请的用途。"
+    },
+    {
+      "file": "images/03-license.webp",
+      "caption": "授权申请页汇总所选录音，收集作品用途、名称和联系邮箱。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/tines",
+      "title": "Tines",
+      "credit": "Tines（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

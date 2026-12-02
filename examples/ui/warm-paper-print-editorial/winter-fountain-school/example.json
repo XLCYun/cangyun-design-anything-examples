@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "冬泉实地课",
+  "description": "虚构的 Winter Fountain School 为学员提供冬季公共喷泉实地课程，帮助他们查看课程、复习现场讲义并预约场次。界面借鉴纸质刊物的暖纸色、衬线标题、等宽小字和细墨线，配以麦黄色的操作区、少量印刷红和限色套印插画。",
+  "style": "暖纸印刷刊物",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "冬泉实地课首页，通栏图版下列出三站课程。"
+    },
+    {
+      "file": "images/02-field-notes.webp",
+      "caption": "第一站课程讲义，左侧是课程目录，正文并列展示喷泉盆剖面与巡看清单。"
+    },
+    {
+      "file": "images/03-book-a-walk.webp",
+      "caption": "场次预约页，可在左栏选择场次并在右栏填写报名信息。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://worksinprogress.co/",
+      "title": "Works in Progress",
+      "credit": "Works in Progress（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

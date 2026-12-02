@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "谷物装车场筒仓时段调度",
+  "style": "黑白灰底、明黄强调与几何圆角控件",
+  "description": "Grain Slot 是一套虚构的谷物装车调度界面。调度员可以查看当日排班、编辑装车预约，并在筒仓目录核对货位和下一笔预约。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "装车排班按筒仓和小时列出预约，黄色详情卡显示 GS-208 的装车信息。"
+    },
+    {
+      "file": "images/02-booking.webp",
+      "caption": "预约编辑页显示筒仓、货车和重量，并标出已选的 09:00–10:00 装车时段。"
+    },
+    {
+      "file": "images/03-silos.webp",
+      "caption": "筒仓目录支持按谷物筛选，右侧示意图标出 Silo 02，并列出它的装车货位和下一笔预约。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/abcdinamo",
+      "title": "Dinamo Typefaces",
+      "license": "未明确",
+      "credit": "Dinamo Typefaces。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

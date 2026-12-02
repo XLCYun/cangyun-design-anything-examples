@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "果园换班",
+  "description": "Wrenvale Crew 为虚构果园的季节工提供换班和排班服务。页面用近白底、近黑字和细灰线区分信息层级，暖灰用于标签与图表，首页以低饱和的果园实拍风格照片交代工作场景。",
+  "style": "黑白暖灰",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页 · 查看下一班与正在开放的换班机会"
+    },
+    {
+      "file": "images/02-exchange.webp",
+      "caption": "换班板 · 筛选待换班次并查看交接详情"
+    },
+    {
+      "file": "images/03-my-week.webp",
+      "caption": "我的本周 · 查看每天的工时并发布班次"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/area17",
+      "title": "AREA 17",
+      "credit": "AREA 17。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "沿海晒盐塘盐花分级与收成认领",
+  "style": "纸灰底、冷调材质摄影与衬线排版",
+  "description": "虚构盐场以盐塘俯拍公布春季收成，用盐晶近景和分级表呈现库存，再让读者选择数量和提取地点、核对金额并认领盐花。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "盐塘俯拍与春季收成公告，展示批次、可认领量和两个操作入口。"
+    },
+    {
+      "file": "images/02-grades.webp",
+      "caption": "盐花颗粒近景、分级表与春季库存条形图。"
+    },
+    {
+      "file": "images/03-claim.webp",
+      "caption": "盐花认领表单与订单摘要，展示提取地点、批次和小计。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/kseniaschnaider",
+      "title": "KSENIASCHNAIDER",
+      "license": "未明确",
+      "credit": "KSENIASCHNAIDER（发布方）。风格灵感来源，构图与图片内容均为原创。"
+    }
+  ]
+}

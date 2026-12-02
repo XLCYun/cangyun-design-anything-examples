@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "老式有轨电车驾驶模拟器预约",
+  "description": "Tram Cab 是虚构的老式有轨电车驾驶模拟器预约网站。三张界面展示体验介绍、线路比较和时段预约。",
+  "style": "几何构成与粗体大字",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页用粗体标题和驾驶室照片介绍体验，提供预约入口和两条线路预览。"
+    },
+    {
+      "file": "images/02-routes.webp",
+      "caption": "线路页用三站地图展示港边体验，并对照两条线路的时长和价格。"
+    },
+    {
+      "file": "images/03-book.webp",
+      "caption": "预约页可选日期和时段，并在摘要卡中查看本场体验与费用。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/studiodumbar-work",
+      "title": "Studio Dumbar/DEPT®",
+      "credit": "Studio Dumbar/DEPT®。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

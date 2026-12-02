@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "彩窗碎片收藏与借阅",
+  "description": "虚构的古董彩窗玻璃碎片收藏与借阅平台，涵盖首页、馆藏目录和借阅申请。米纸纹理、圆润的松墨绿标题和薄描边勾勒出印刷品的质感，局部套色和叶脉细线表现玻璃材质。三页沿用同一组标本图，访客可以从馆藏入口一路辨认到借阅摘要。",
+  "style": "米纸底色、手绘线描与套色印刷",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页以青苔绿与靛蓝的彩窗碎片引出馆藏，下方并列展示精选藏品与借阅入口。"
+    },
+    {
+      "file": "images/02-collection.webp",
+      "caption": "目录把搜索、颜色筛选和排序放在记录表上方，缩略图、年代和状态标签便于逐条核对。"
+    },
+    {
+      "file": "images/03-loan-request.webp",
+      "caption": "借阅申请左侧填写联系方式、日期和用途，右侧摘要展示琥珀叶纹碎片及其编号。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/droog",
+      "title": "Droog",
+      "credit": "Droog（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

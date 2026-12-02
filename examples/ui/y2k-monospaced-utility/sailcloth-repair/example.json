@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "帆布工坊｜小型帆船旧帆修补委托",
+  "description": "供小型帆船船主登记旧帆破损并追踪修补进度的三页桌面界面。首页显示当前委托，登记页收集帆型、破损长度和照片，记录页列出修补范围与工序。",
+  "style": "Y2K 等宽工具界面。暖白背景、雾蓝状态和细线边框，搭配帆布材质近景与方格内的补片线描。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "从首页发起旧帆修补，或查看 Harbor 18 主帆的当前委托。"
+    },
+    {
+      "file": "images/02-new-repair.webp",
+      "caption": "登记船名、帆型和破损长度，为工坊添加破损照片。"
+    },
+    {
+      "file": "images/03-repair-record.webp",
+      "caption": "查看 Harbor 18 主帆的破损尺寸与修补进度，缝合工序旁附有补片示意。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/paper-mono",
+      "title": "Paper Mono",
+      "credit": "Paper（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

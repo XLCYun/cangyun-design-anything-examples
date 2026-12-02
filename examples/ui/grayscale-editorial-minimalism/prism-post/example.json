@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "棱镜邮局",
+  "description": "以近白底、紧凑的无衬线排版和细灰线建立秩序，让原色器材摄影、深绿图表和一处砖红细节突出重点。棱镜邮局是一个虚构的老式双筒望远镜档案与邮寄鉴定服务。",
+  "style": "黑灰编辑式极简",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "棱镜邮局首页，以双筒望远镜标本摄影和两条入口介绍档案检索与邮寄鉴定。"
+    },
+    {
+      "file": "images/02-archive.webp",
+      "caption": "望远镜档案页，左侧可按制造商、型号与年代查阅记录，右侧用短柱状图呈现馆藏年代分布。"
+    },
+    {
+      "file": "images/03-appraisal.webp",
+      "caption": "邮寄鉴定申请页，将铭牌资料、照片和回寄方式放在同一表单，旁边显示申请摘要。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/studiomut",
+      "title": "Studio Mut",
+      "credit": "Studio Mut。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "夜格暗房",
+  "description": "夜格暗房是一个虚构的社区黑白摄影暗房。会员可以预约放大工位，记录每张试印的相纸、曝光时间和滤色等级。界面借鉴简报中的炭黑底色、银白主操作和局部红色焦点，用一束暗房红光串联设备照片、预约选中态和试印对比图。",
+  "style": "炭黑银白与暗房红",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "夜格暗房首页介绍黑白摄影放大工位，并显示最近可约时段和相纸设备。"
+    },
+    {
+      "file": "images/02-book-a-bay.webp",
+      "caption": "预约页按日期筛选工位和时段，右侧同步显示费用及选中的预约信息。"
+    },
+    {
+      "file": "images/03-print-log.webp",
+      "caption": "试印记录页把相纸、曝光时间和滤色等级排成表格，右侧显示河桥试印样片和曝光对比。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/raycast",
+      "title": "Raycast",
+      "credit": "Raycast（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

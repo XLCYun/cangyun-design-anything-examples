@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "自奏钢琴纸卷交换馆",
+  "description": "查找自奏钢琴纸卷，按兼容规格筛选藏品，核对穿孔、品相及纸边修补，再发起交换。三页以纸白留白、细边线和低饱和纸卷照片呈现纸本档案的质感。",
+  "style": "极简留白与静物摄影",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "从纸卷近景进入交换馆，下方三张藏品卡可快速比较曲目和规格。"
+    },
+    {
+      "file": "images/02-catalog.webp",
+      "caption": "用 88-note 规格和可交换状态筛选纸卷，再逐行核对卷号、曲目和品相。"
+    },
+    {
+      "file": "images/03-roll-detail.webp",
+      "caption": "查看 Harbor Waltz 的纸边修补与孔位，核对兼容规格后发起交换。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://creative.smiles.co.jp/projects/iki/?category=projects&responsible=design",
+      "title": "IKI SAKAZUKI",
+      "credit": "Smiles。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

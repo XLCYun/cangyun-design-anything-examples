@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "枝间借宿",
+  "description": "枝间借宿是一个虚构的社区鹦鹉短住服务，供养鸟人了解寄养空间、提交入住意向和比选室内栖架。界面用高反差衬线标题、暖白网格、自然光摄影和饱和蓝操作按钮。",
+  "style": "暖白纪实编辑风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "枝间借宿首页。白底标题和窗边鹦鹉的纪实照片左右并排，下方两张入口卡通往寄养预约和栖架比选。"
+    },
+    {
+      "file": "images/02-stay-request.webp",
+      "caption": "寄养预约。左栏收集入住信息，右栏用照片和简短摘要预览选中的窗边房。"
+    },
+    {
+      "file": "images/03-perch-guide.webp",
+      "caption": "栖架比选。上方是三种木制栖架的独立棚拍，下方可按用途筛选并对照材质与摆放位置。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/square",
+      "title": "Square",
+      "credit": "Square（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

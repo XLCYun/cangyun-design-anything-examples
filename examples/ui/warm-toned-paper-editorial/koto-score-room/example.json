@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "筝谱借阅与合奏排练时段预约",
+  "description": "筝谱馆工作台将筝谱借阅与合奏排练预约放在同一入口。三张界面分别展示任务首页、可搜索和筛选的谱库，以及可选择日期、房间和时段的预约页。",
+  "style": "暖色纸本编辑风格",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页并列展示谱库入口与推荐排练时段，下方列出个人借阅记录。"
+    },
+    {
+      "file": "images/02-scores.webp",
+      "caption": "按合奏编制筛选筝谱，在表格中查看分谱数量、借阅状态和操作。"
+    },
+    {
+      "file": "images/03-rehearsals.webp",
+      "caption": "选择排练日期、房间和时段，在右侧核对预约信息及演奏人数。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/qin-saba-italy-travel/50541/",
+      "title": "Q’in Saba Italy Travel",
+      "credit": "Riccardo Mitidieri。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

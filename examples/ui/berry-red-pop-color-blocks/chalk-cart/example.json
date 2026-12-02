@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "街区粉笔工具箱借还",
+  "description": "Chalk Cart 是一套虚构的街区公共服务界面。居民可以了解工具箱用法，预约取箱地点和时段，再沿步行地图找到归还推车。",
+  "style": "高饱和色块与波普。以浆果红和奶油色形成高反差，搭配超窄粗标题、暖调粉笔静物和直角控件。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页介绍如何取箱、绘画和归还，并显示 Maple Square 的可借数量。"
+    },
+    {
+      "file": "images/02-borrow.webp",
+      "caption": "预约页可选择工具箱、取箱地点、日期和时段，右侧摘要汇总预约信息。"
+    },
+    {
+      "file": "images/03-return.webp",
+      "caption": "归还页显示到期日期、各归还点和前往 Maple Square 的步行路线。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cssdesignawards.com/sites/carnilove/50460/",
+      "title": "Carnilove",
+      "credit": "Ashfall Studio。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

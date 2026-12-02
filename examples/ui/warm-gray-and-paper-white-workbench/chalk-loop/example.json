@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "攀岩粉袋循环",
+  "description": "虚构攀岩馆用 Chalk Loop 交接公用粉袋、称重补粉和查阅借还记录。暖灰衬底、纸白工作区、细线与紧凑字排构成安静的前台工具，低饱和蓝标记操作焦点，淡橙和淡绿用于表示粉袋状态。馆名、编号和数值均为虚构。",
+  "style": "暖灰纸白工作台",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "换班总览。查看前台架位上的 18 只粉袋和待补粉顺序。"
+    },
+    {
+      "file": "images/02-refill.webp",
+      "caption": "粉袋 CL-07 的补粉称重。根据袋重和台秤读数核对补粉量。"
+    },
+    {
+      "file": "images/03-issue-log.webp",
+      "caption": "借还流水。按日期、动作和柜台查找记录，并核对选中记录。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.saasframe.io/examples/hyperline-dashboard-2026",
+      "title": "Hyperline",
+      "credit": "Hyperline（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

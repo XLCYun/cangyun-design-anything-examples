@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "正午工坊",
+  "description": "为学习者提供日晷装配课和光影实验台的虚构科学工坊。冷灰白与灰绿模块构成桌面网格，宽体钴蓝标题和少量亮黄操作贯穿三页。哑光铝、半透明亚克力和清晰的投影把日晷与测影过程连起来。",
+  "style": "钴蓝实验室",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "正午工坊首页，展示矩形日晷，并提供装配课和光影实验入口。"
+    },
+    {
+      "file": "images/02-build.webp",
+      "caption": "日晷装配课，图示晷针与底板的安装位置，并列出所需部件。"
+    },
+    {
+      "file": "images/03-light-lab.webp",
+      "caption": "光影实验台，拖动灯光角度并观察影长曲线。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/inanimate",
+      "title": "Inanimate",
+      "credit": "Inanimate（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

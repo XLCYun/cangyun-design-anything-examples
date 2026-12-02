@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "城市纪念冰箱贴交换俱乐部",
+  "style": "拼贴与剪贴簿",
+  "description": "Magnet Swap 是一个虚构的城市纪念冰箱贴交换俱乐部。三页分别展示新藏品、按城市筛选与收藏、查看双方藏品及寄送进度。炭黑、暖白和浅灰米衬托金属与陶瓷的质感，薄荷绿突出主要操作和交换状态。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "首页在冰箱门上展示电车、灯笼和瓷砖冰箱贴，下方列出三件新上架藏品。"
+    },
+    {
+      "file": "images/02-browse.webp",
+      "caption": "浏览六件城市纪念冰箱贴，按城市筛选并收藏感兴趣的藏品。"
+    },
+    {
+      "file": "images/03-swaps.webp",
+      "caption": "查看与 Mika 交换的两件藏品和寄送进度，寄出后可填写快递单号。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/vs-goods",
+      "title": "VS/Goods",
+      "credit": "VS/Goods。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

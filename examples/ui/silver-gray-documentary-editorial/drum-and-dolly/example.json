@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "滚筒巡修",
+  "description": "Drum & Dolly 是一家虚构的流动维修团队，为自助洗衣店安排洗衣机和烘干机的上门维修。三页沿用雾白与墨黑的对比、银灰雾面控件和紧凑列网。黑白纪实照片记录维修现场，饱和蓝提示当前步骤，哑金标记少量待确认事项。",
+  "style": "银灰纪实编辑风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "滚筒巡修首页，查看维修范围和上门预约入口。"
+    },
+    {
+      "file": "images/02-visits.webp",
+      "caption": "上门排程按日期、地点和区域查找工单，表内显示到访时段。"
+    },
+    {
+      "file": "images/03-machine.webp",
+      "caption": "Cedar Wash 的 4 号洗衣机工单，显示检修位置、工单进度与现场备注。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/bureauborsche",
+      "title": "BUREAU BORSCHE",
+      "credit": "Bureau Borsche。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

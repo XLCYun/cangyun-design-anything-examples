@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "退役赛艇拍卖",
+  "description": "Juniper Slip 是一场虚构的退役赛艇公开拍卖。访客可浏览船况并预约到船库看船。界面用暖白与米白铺底，以墨蓝文字、细线和疏朗网格组织信息，少量淡玫瑰粉用于显示船况图中的重点。",
+  "style": "暖白墨蓝的纸面编辑风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-home.webp",
+      "caption": "Juniper Slip 拍卖首页。船库照片与拍卖入口并列，下面列出看船信息和两艘拍品。"
+    },
+    {
+      "file": "images/02-lot-detail.webp",
+      "caption": "Cedar Wake 拍品详情。左侧是赛艇影像，右侧是估价与预约入口，下方列出规格和分部船况。"
+    },
+    {
+      "file": "images/03-book-visit.webp",
+      "caption": "船库看船预约。访客在左侧选择日期和时段，再在右侧填写联系方式和到访人数。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://arche.directory/sites/goodbooks",
+      "title": "Good Books",
+      "credit": "Good Books（发布方）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}
