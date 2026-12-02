@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "柳巷公寓屋顶晾晒场试点",
+  "style": "橄榄旧刊拼贴",
+  "description": "暗橄榄绿与暖旧纸统一色调，细颗粒、毛边和织物剪片集中在主视觉。目录和流程沿稳定网格排列，数据页把纹理留在外缘，让刻度和文字保持清晰。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "暗橄榄绿底上，晾衣架与被风鼓起的亚麻布组成主视觉。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个编号与晾晒实物图示组成两行目录。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "柱图比较四个时段，标出正午高峰、首周总量和正午占比。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "带箭头的折线路径串起四张纸签，从预约走到清洁归还。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/cutout-collages-aesthetic-company-profile/29836",
+      "title": "Cutout Collages Aesthetic Company Profile Pink and Green",
+      "credit": "SlidesCarnival（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

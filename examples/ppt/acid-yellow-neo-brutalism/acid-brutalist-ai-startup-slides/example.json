@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Acid Brutalist AI Startup Slides",
+  "style": "新粗野主义",
+  "description": "The black-and-yellow palette, oversized type, hard-edged geometry, and energetic visual contrasts",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01.jpg",
+      "caption": "black-and-yellow title treatment"
+    },
+    {
+      "file": "images/02.jpg",
+      "caption": "fragmented workflow"
+    },
+    {
+      "file": "images/03.jpg",
+      "caption": "core capabilities"
+    },
+    {
+      "file": "images/04.jpg",
+      "caption": "Market opportunity slide"
+    },
+    {
+      "file": "images/05.jpg",
+      "caption": "Competitive positioning slide"
+    },
+    {
+      "file": "images/06.jpg",
+      "caption": "milestones"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://ppttemplate.ai/templates/acid-brutalist-ai-startup-slides",
+      "title": "Acid Brutalist AI Startup Slides",
+      "credit": "Templates by ppttemplate.ai (CC BY 4.0)。原样转载，未作改动。",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+    }
+  ]
+}

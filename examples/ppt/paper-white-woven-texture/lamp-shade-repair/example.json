@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "旧灯罩，再用一次",
+  "style": "纸白织纹",
+  "description": "以近白画布、宽边距和柔墨灰无衬线字组织信息，用浅砂色织物和漫射光表现灯罩的纹理。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "灯罩包边与棉线针脚的近景，呈现社区灯罩翻修计划。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "服务范围、送修方式、试行记录和翻修流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "首月翻修 45 件，其中 20 件更换罩面。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "从登记、选样、翻修到取回的四步服务流程。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://justfreeslide.com/download/japanese-themed-powerpoint-template-free-download/",
+      "title": "Japanese Themed PowerPoint Template",
+      "credit": "忘吃药的晓公子（CRAZYPPTer）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Personal Use License"
+    }
+  ]
+}

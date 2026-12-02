@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "溪岸灯笼夜游",
+  "style": "冷光折面",
+  "description": "珍珠白与午夜海军蓝交替铺底。钴蓝和冰青集中在磨砂玻璃的折面与亮边，淡暖粉点亮灯芯和少量反光。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "折面灯笼居中，配原创社区标志、汇报人及日期。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四枚阶梯排列的玻璃折片承载议程编号与图标。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四场累计 96 人次，第三场以 30 人到场居首。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "深蓝底上的四站时间线，从 18:30 签到领灯到 19:40 还灯合影。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/liquid-glass",
+      "title": "Liquid Glass Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

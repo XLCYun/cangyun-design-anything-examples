@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "梯田稻谷接驳",
+  "style": "松绿铜金图版",
+  "description": "双层深绿划分信息区，铜金点亮田岸、图标和关键部件，冷白粗黑体突出标题与数字。线条和轴测图将物件细节对齐到统一网格。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "装着两袋稻谷的双轮手推车停在梯田田岸，左侧呈现试行方案和汇报信息。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四组错落排布的铜金图标介绍田边集袋、短程推运、平台交接和空车返回。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "上方列出每袋少等 4 分钟和 50% 的降幅，下方用点阵对照人工接力与手推车接驳的平均等待时间。"
+    },
+    {
+      "file": "images/04-callout.webp",
+      "caption": "轴测图用三处引线标出批次卡、托盘挡边和脚踏制动。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/SlideSpeak/presentation-design-prompts/tree/main/prompts/circuit",
+      "title": "Circuit",
+      "credit": "SlideSpeak。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ]
+}

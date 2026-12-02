@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "拾釉修复室｜秋季修复小结",
+  "description": "虚构的陶瓷修复室向委托人回顾秋季工作。以纸白留白、粗体无衬线字和珊瑚粉、灰青、灰紫的哑光等距器物串联封面、议程、交付数据和修复流程。",
+  "style": "纸白等距工坊",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "纸白背景上并置左侧粗体标题与右侧等距陶碗，移开的弧形缺片交代修复主题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "用陶片托盘、修复工具、档案卡和包裹盒提示四组议程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向柱状图比较三类器物的交付件数，右侧列出总量、类别数和茶盏占比。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "同一水平线串联四道修复工序，等距器物标示各步骤。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/isometric-infographics",
+      "title": "Isometric Infographics",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo - Terms & Conditions"
+    }
+  ]
+}

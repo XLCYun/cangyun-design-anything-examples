@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "旧屋石板瓦回收再利用试点",
+  "style": "暖纸灰绿手册风",
+  "description": "暖纸白铺底，炭黑衬线标题与人文无衬线正文形成书册的排印层次，浅灰绿瓦片和轻手绘线条点缀大块留白。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "一枚从旧屋面抽出的石板瓦，带出回收再利用试点的主题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四幅工具与瓦片插图依次介绍拆取、分级、配瓦和复铺。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "来自三处旧屋面的 100 片样瓦中，60 片可直接复用，30 片需裁切，10 片淘汰。"
+    },
+    {
+      "file": "images/04-annotated.webp",
+      "caption": "放大的旧瓦标出钉孔、瓦面、边缘和宽度四项检查。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://explore.wps.com/templates/japanese-zen-wabi-sabi-minimalist",
+      "title": "Japanese Zen Wabi-Sabi Minimalist",
+      "credit": "WPS Office（发布方，设计者未单列）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

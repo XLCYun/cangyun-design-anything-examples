@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "社区雨水花槽蓄水试点",
+  "style": "深蓝微光",
+  "description": "深海军蓝铺底，冰青勾勒湿石、水面和剖面结构。冷白粗体标题和宽松留白建立层级，少量琥珀橙标出进水口和数据结论。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "夜色中的湿石路缘斜贯画面，引向积水花槽，左上为原创路缘水滴标志。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "左侧冰青编号与线描图标组成纵向索引，右侧逐行列出选址、施工、降雨结果和后续养护。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "分格横条对比三个点位的蓄水量。单场模拟降雨深度为 20 毫米，合计蓄水 900 升。"
+    },
+    {
+      "file": "images/04-cutaway.webp",
+      "caption": "四条引线指明进水口、种植土、碎石储层和出水管。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/futuristic-background",
+      "title": "Futuristic Background Presentation",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo - Terms & Conditions"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "手工纸灯罩计划｜桑皮纸样件试制",
+  "description": "虚构的折页工房回顾一轮桑皮纸灯罩试制。暖白保留纸张本色，雾粉与浅薰衣草紫的薄染呼应透过褶面的灯光。",
+  "style": "粉紫水彩纸纹",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "点亮的桑皮纸样件呈现褶面的透光质感。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "从材料、打样到试制和工序，四项议程对应四枚线描图标。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三周共完工 54 只，第 3 周的完工量是第 1 周的两倍。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "用裁纸、折褶等四步说明如何制作纸灯罩。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/orlando-free-presentation-template/11962",
+      "title": "Watercolor Waves Slides",
+      "credit": "SlidesCarnival（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

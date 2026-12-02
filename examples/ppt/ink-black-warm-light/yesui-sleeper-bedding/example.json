@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "夜穗卧铺｜夜车铺床试点",
+  "description": "虚构夜行列车试用预配床品包。近黑底色、暖白无衬线字与炭灰细线建立层级，暖光照片衬出织物的肌理，数据页用琥珀色标出末周。",
+  "style": "墨黑暖光",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "黑底排版搭配暖光卧铺照片，突出夜车床品试点的主题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四行目录以编号和线描图标定位，织物特写呼应床品预配。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三项指标在上方并排，下方折线呈现四周平均铺床时间，以琥珀色标出末周。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四个编号节点串起班前铺床作业，标题和说明沿轨线上下交错。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.yaellevine.com/m/#tile-hulu",
+      "title": "Hulu · Keynote Data Slides",
+      "credit": "Yael Levine。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

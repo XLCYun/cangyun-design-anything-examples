@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Quarterly Performance Check-In Deck",
+  "style": "等距插画与立体信息",
+  "description": "Its blue and pink illustrated isometric style",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01.jpg",
+      "caption": "isometric business artwork"
+    },
+    {
+      "file": "images/02.jpg",
+      "caption": "goal completion and milestone tracking"
+    },
+    {
+      "file": "images/03.jpg",
+      "caption": "editable objectives"
+    },
+    {
+      "file": "images/04.jpg",
+      "caption": "collaboration highlights"
+    },
+    {
+      "file": "images/05.jpg",
+      "caption": "Action plan slide"
+    },
+    {
+      "file": "images/06.jpg",
+      "caption": "next-quarter planning"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://ppttemplate.ai/templates/quarterly-performance-checkin-deck",
+      "title": "Quarterly Performance Check-In Deck",
+      "credit": "Templates by ppttemplate.ai (CC BY 4.0)。原样转载，未作改动。",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+    }
+  ]
+}

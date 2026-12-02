@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Pixel Art Workshop",
+  "style": "像素与复古游戏",
+  "description": "Let's draw very tiny pictures!",
+  "author": "XLCYun",
+  "license": "CC-BY-SA-4.0",
+  "images": [
+    {
+      "file": "images/01.png",
+      "caption": "Slide 13"
+    },
+    {
+      "file": "images/02.png",
+      "caption": "Slide 14"
+    },
+    {
+      "file": "images/03.png",
+      "caption": "Slide 16"
+    },
+    {
+      "file": "images/04.png",
+      "caption": "Slide 19"
+    },
+    {
+      "file": "images/05.png",
+      "caption": "Slide 22"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://blinry.org/pixel-art-workshop/",
+      "title": "Pixel Art Workshop",
+      "credit": "Sebastian Morr（blinry）。原样转载，未作改动。",
+      "license": "CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+    }
+  ]
+}

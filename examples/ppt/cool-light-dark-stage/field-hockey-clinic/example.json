@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Bluehour 青少年曲棍球基础训练营",
+  "style": "冷光暗场",
+  "description": "午夜靛蓝铺底，冰白窄体字与少量冰青高光形成对比。哑光器材在局部侧光下显出轮廓，图表和注释保留连续的深色留白。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "夜场球杆与曲棍球近景配原创双杆标志，引出面向 11–14 岁学员的基础训练营。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条带编号和图标的课程目录，覆盖握杆与站姿、控球、推传和小场对抗。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "等值方格展示 20 名学员的模拟传球成功率从 40% 升至 80%，每个着色方格代表 20 个百分点。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "以双锥桶球门和传球箭头为中心，说明摆门、站位、推传和重复练习四步。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/introduction-to-cyber-crime-slides/200178",
+      "title": "Introduction to Cyber Crime Slides",
+      "credit": "SlidesCarnival（页面署名 Mervin Lance）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "枫巷社区厨余堆肥试点",
+  "style": "纸白暖调纪实",
+  "description": "宽松的纸白留出阅读空间，纤细标题和清晰的正文字重建立层级。灰鼠尾草绿、浅麦金和烟草棕衔接纪实风格照片、图表与流程。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "厨余桶、橘皮和木板的横幅照片交代试点现场。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "社区花园与四条编号议程并排，交代从投放到处理的汇报顺序。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四根柱子共用从零起步的重量轴，配试点总量、末周重量和首末周比值。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四步流程从家庭小桶走到社区堆肥箱。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/editorial-magazine",
+      "title": "Editorial Magazine Presentation",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo Terms of use"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "餐馆牡蛎壳回收试点",
+  "style": "钴蓝壳纹",
+  "description": "以钴蓝与冰白交替铺底，用墨蓝衬线大字和雾蓝细线组织信息。牡蛎壳、回收桶与手推车采用哑光等距造型，薄荷绿点亮周转箱边沿。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "两枚等距牡蛎壳在钴蓝封面下半部跨幅展开，上方以原创壳纹标志和居中标题介绍港区餐馆回收试点。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四行菜单式目录依次预告回收缘由、取货路线、试点数据和交付去向。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三个月的回收量从 200 公斤增至 600 公斤，累计 1,200 公斤。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四件等距物件示意分拣、取货、称重和交付入场。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/isometric-company",
+      "title": "Isometric Company Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

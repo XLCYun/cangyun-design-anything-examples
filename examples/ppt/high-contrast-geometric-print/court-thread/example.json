@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "社区羽毛球拍穿线服务试点",
+  "style": "高反差几何印刷",
+  "description": "大块黑白与粗细分明的无衬线字组织信息。亮黄标示数据与动线，朱红和中蓝用于小图示，灰阶实物特写与平涂图形形成材质对比。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "近黑底上的白色粗体配拍框、线床和穿线机夹具的灰阶特写。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个编号、线描图示与议程条目沿横线排开。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四根共用刻度的黄条显示每周穿线量，旁列总量和后两周占比。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "亮黄纵轴依次串起收拍、确认磅数、穿线和取拍，图标、编号与说明逐行对应。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/bauhaus",
+      "title": "Bauhaus",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Terms & Conditions"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

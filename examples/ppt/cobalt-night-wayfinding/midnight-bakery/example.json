@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "夜班取面包",
+  "style": "钴蓝夜间导视",
+  "description": "钴蓝和墨蓝组织画面，荧光黄绿突出标题与关键读数。冷青和银白描绘柜体与纸袋，少量洋红点亮标签。几何粗体、硬边色块和细引线贯穿四页。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "面包从夜间领取柜中露出，原创开窗标志与两行标题并列。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "月牙、面包、柱形和柜门四个图标依次引出需求、供给、结果和交接。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四周领取量从 100 条增至 250 条，累计 700 条，第四周为首周的 2.5 倍。"
+    },
+    {
+      "file": "images/04-locker.webp",
+      "caption": "领取柜剖视图用四条引线标示装袋、贴签、领取和收尾。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/neon-cyberpunk-style-theme/66531",
+      "title": "Neon Cyberpunk Style Theme Slides",
+      "credit": "SlidesCarnival（页面署名 Mervin Lance）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

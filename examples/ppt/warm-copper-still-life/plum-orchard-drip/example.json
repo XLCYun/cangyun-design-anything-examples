@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "李子园低压滴灌试点",
+  "style": "暖铜静物纪实",
+  "description": "深色页用暖铜侧光勾勒哑光管件与湿土，浅色页以粉白底、浅银细线和铜褐数字组织信息。四页沿用几何无衬线、对齐的页脚和充足留白。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "铜光照亮滴头和悬滴，深紫李子点出试点场景。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "晨光中的果树行与四条带编号、图标和短说明的目录并排。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "条形图对照模拟用水量，每行日均用水由 120 升降至 90 升，降幅 25%。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "贴地拍摄的铺管画面下方，细铜线串联清管、降压、滴灌和复核四步。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidechef.net/templates/meta-vr-glasses-template/",
+      "title": "Meta VR Glasses Theme PowerPoint Template",
+      "credit": "SlideChef。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

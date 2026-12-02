@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "社区口琴入门包借阅",
+  "style": "纸白荧彩套印",
+  "description": "纸白和炭黑建立阅读层级，电蓝、荧光粉和柠檬黄用于重点和图示。纸纤维、网点与局部套色保留手工印刷质感。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "炭黑标题与大幅口琴网点插画并置，荧彩集中在琴身和折页上。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议题用专色图标区分器材、借期、借阅量和归还环节。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四周借出量逐周增加，两个大数字概括总量与首末周差距。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四幅小图从预约排到归还，借期提示位于页脚。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://explore.wps.com/templates/risograph-print-aesthetic",
+      "title": "Risograph Print and Zine Aesthetic Presentation",
+      "credit": "WPS Office（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

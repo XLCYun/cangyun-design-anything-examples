@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "星潮灯塔夜班交接",
+  "description": "虚构的星潮灯塔回顾夜班交接试行。墨蓝黑与靛蓝表现夜色，像素图形描绘灯室和交接用具，用暖黄、浅紫和明绿区分信息层级。",
+  "style": "靛蓝像素风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "灯室的暖黄光束穿过靛蓝海面，封面标明夜班交接主题与灯塔站名。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四组编号把交接分成日志、巡查、口头简报和签字，每项配一枚像素图标。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向条形图显示，四周内口头简报平均用时从 12 分钟缩短到 6 分钟。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "四个节点串起 18 分钟交接，从读日志到双方签字。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://otojadi.gumroad.com/l/pixel-night-retrogame-presentation-template",
+      "title": "Pixel Night: Retro Game Aesthetic",
+      "credit": "otojadi。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Personal Use Only"
+    }
+  ]
+}

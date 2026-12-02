@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "枝湾阅览室低噪软木地板试点",
+  "style": "暖灰纸面现代主义",
+  "description": "暖灰纸底、紧缩黑体和少量高饱和实色建立阅读层级。材料侧影与朱红聚焦封面，施工图示串起目录，深蓝和金黄分别组织数据与流程。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "暖灰纸底上的软木板剖面交代试点材料。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条章节路径对应场地、材料、对照试验和施工计划。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "两根横条标出模拟测试的脚步冲击声，相差 20 dBA。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "时间线展示停用场地、整平、铺板和复检四个阶段。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://explore.wps.com/templates/bauhaus-primary-color-geometry",
+      "title": "Bauhaus Geometric Presentation",
+      "credit": "WPS Office（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

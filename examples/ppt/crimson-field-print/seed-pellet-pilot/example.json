@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "城市空地草籽丸小试",
+  "style": "绛红田野印本",
+  "description": "深绛红与暖纸白交替铺底，高反差宋体、细直线和轻微纸纹呈现田野简报的印刷质感，琥珀棕用于土层剖面和田间图标。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "城市空地的土层剖面露出草籽丸与初生草叶。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条带图标的索引列出场地分组、播法、试验结果与下轮安排。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四周后，散播组有 4 块样方达标，草籽丸组有 6 块。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "四个日期串起划样方、播撒、复测和复盘。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.aippt.cn/template/ppt/detail/640601.html",
+      "title": "红色精美大气非物质文化遗产剪纸介绍PPT",
+      "credit": "AiPPT 模板广场（创作者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "第二排剧团的剧场无障碍字幕试点",
+  "style": "暖纸灰阶剧场编辑风",
+  "description": "暖纸白和低饱和实物照片贴近剧场节目册的观感。衬线标题、无衬线正文与细分隔线区分层级。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "通栏浅幅照片呈现幕布和低位字幕屏，标题与日期在下方排开。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个议题配剧场实物细节，介绍服务范围、观众动线、试点数据和操作流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向柱图对比场次，三项指标交代试点规模和分布。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "竖向编号串起四个交接节点，从锁定台本到演后复盘。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidepoise.github.io/",
+      "title": "A second thinking system",
+      "credit": "Henry W. / SlidePoise。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

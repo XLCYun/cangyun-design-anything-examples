@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "把纸缝成书｜春季手缝装订课",
+  "description": "虚构的页隙装订社回顾春季手缝装订课。灰阶照片呈现纸纤维、线迹和布纹，雾白版面以浅粉标记重点，宋体标题与无衬线说明形成层级。",
+  "style": "灰阶杂志风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "摊开的手缝书露出锁线和纸纤维，左侧留白用于课程标题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "题名与折页照片并排放在上方，下方用两行两列呈现四项课程内容。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横条比较四期完课人数，右侧列出总人数和开班期数。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "装订台静物照带出折页、打孔、穿线和收尾四个步骤。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/elegant-fashion",
+      "title": "Elegant Fashion",
+      "credit": "Slidesgo（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Licensing Agreement for Slidesgo Contents"
+    }
+  ]
+}

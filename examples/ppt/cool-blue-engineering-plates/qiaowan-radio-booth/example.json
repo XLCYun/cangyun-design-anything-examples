@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "移动录音间｜桥湾社区电台试点",
+  "description": "虚构的桥湾社区电台拟搭建一座可拆装的移动录音间。藏蓝图底、冰蓝细线和轴测剖面带出工程图质感，暖橙只用于标记入口和局部构造。",
+  "style": "冷蓝工程图版",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "左侧大幅轴测图把门框、工作台和架空底脚画在同一视角内。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程按场地、入口、测试和安装的顺序排开。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "同一 68 分贝舱外基准下，密封门的模拟降噪量为 24 分贝。"
+    },
+    {
+      "file": "images/04-structure.webp",
+      "caption": "四张线描卡片标出门边、板缝、内壁和底脚的安装位置。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://indox.org/en-US/use-cases/gallery-blueprint-technical",
+      "title": "Blueprint Technical — Cooley and Tukey, 1965: the fast Fourier transform",
+      "credit": "Hugo He（ppt-master），Indox 展示。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ]
+}

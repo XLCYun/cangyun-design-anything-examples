@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "岬湾潮池公众导览试点",
+  "style": "象牙纸暖调纪实",
+  "description": "暖色纤维纸、粗衬线标题和暖灰细线组织信息。自然光照片交代场景，深印刷红突出数据和流程时间。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "退潮后露出的岩岸为公众潮池导览开场。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项短说明和排线图示串起集合、路线、观察和试点回顾。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "点图比较四次导览的到访人数，汇总总人数、场均人数和最后一场占比。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "按分钟列出集合、到达潮池、观察和返回四个环节。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://deckgist.com/en/templates/newspaper-slides-template-editorial-presentation",
+      "title": "Newspaper Slides Template: Editorial Front-Page Presentation",
+      "credit": "Deckgist（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

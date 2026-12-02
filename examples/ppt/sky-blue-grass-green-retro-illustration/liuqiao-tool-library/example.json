@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "工具借着用｜柳桥邻里工具馆",
+  "description": "虚构社区工具馆介绍馆藏与借还方式。天蓝和草绿铺开大色面，柠黄和珊瑚橙点亮工具插画，粗重衬线标题搭配清晰的无衬线说明。",
+  "style": "天蓝草绿复古插画",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "以打开的工具柜介绍柳桥邻里工具馆。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四组带图标的议程交代开馆初衷、馆藏、借用情况和借还方式。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三根横条显示月借用量从 40 次增至 80 次，右侧汇总季度借用和期末可借工具数。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四幅工具场景说明从查库存到归还的流程。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/data-science-slides/218756",
+      "title": "Modern Animated Data Science Slides",
+      "credit": "SlidesCarnival（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

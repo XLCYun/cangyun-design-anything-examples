@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "候车亭口述故事录制试点",
+  "style": "暖纸专色孔版",
+  "description": "暖象牙纸与炭黑几何字建立层级，少量专色和网点表现孔版印刷质感，开放的编辑网格容纳叙事与数据。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "空候车亭与便携录音设备构成横幅插画，介绍社区口述故事试点。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "沿线路排列的四站对应试点目标、录制地点、录制结果和现场流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "条形图比较四站录制量，码头和市场两站共录制 70 则，占总数的 70%。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四步流程从邀约排到由讲述者确认是否公开。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/risography-aesthetic-portfolio",
+      "title": "Risography Aesthetic Portfolio",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Terms & Conditions"
+    }
+  ],
+  "prompt": "prompt.txt"
+}
