@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "窑炉余热烘干坯体",
+  "style": "黑白红工业印刷风",
+  "description": "用黑白硬边色面区分页型，以粗体标题、对齐线和少量红色引导阅读。细线设备图、工序与试验数据可以共用一套版式。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "窑炉与烘干架的线描展示余热回用方向。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个章节从热源追踪讲到现场试验。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "同规格批次用电从 100 降至 60 千瓦时。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "热交换、送风、烘干和排湿组成四步工艺。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://explore.wps.com/templates/swiss-grid-typography-showcase-wps-office-template-free",
+      "title": "Swiss Grid Typography Showcase",
+      "credit": "WPS Office（发布方，作者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "面包先订，周末取｜麦角集预订试卖",
+  "description": "虚构的麦角集在周末市集试行面包预订。浅天蓝与暖象牙白铺底，方角粗体字、阶梯边缘和有限色像素插画引导阅读。",
+  "style": "浅天蓝复古像素风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "像素面包与纸袋交代市集取货场景。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个章节以大号等宽数字和烘焙小图标定位。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四根柱子比较四周预订份数，右侧给出累计量与增幅。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "从周三上架到周六交付，四个时间点串起备货与取货。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/pixel-art",
+      "title": "Pixel Art",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

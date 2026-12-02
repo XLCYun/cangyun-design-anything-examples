@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "机械表养护试点回顾",
+  "style": "朱橙单色工坊",
+  "description": "暖灰纸面、窄体粗标题与单色纪实风格摄影形成阅读层级。朱橙标出主读数和关键流程，在无照片的页面也能维持统一风格。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "黑白机芯微距展开齿轮、螺丝与磨痕。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四幅工坊器物线描对应寄修受理、台面养护、试点结果和交还流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四周完成量从 10 枚增至 40 枚，后两周共完成 70 枚，占试点总量的 70%。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四个节点从登记表况排到交还腕表。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/brutalist-visual-communications-portfolio",
+      "title": "Brutalist Visual Communications Portfolio Presentation",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo Terms of use"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

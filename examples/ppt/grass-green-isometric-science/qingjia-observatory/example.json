@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "青岬观星台｜春季公众夜",
+  "description": "虚构天文台复盘四场公众观测。灰调草绿和暖白色面分出信息区，雾蓝、青绿与珊瑚橙为等距器材和图表标记提供色差。",
+  "style": "草绿等距科普风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "草绿底色上方居中排主副标题和署名，下方横向展开等距观测平台。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "便携星图引出导览，四条议程以器材插画和序号区分。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向条形图比较四种观测主题的到访人次，珊瑚色突出星团场。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四张暖白流程卡呈现报到、辨星、观测和记录。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/isometric-city-maps-mk-campaign",
+      "title": "Isometric City Maps MK Campaign",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo - Terms & Conditions"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "台词有了座位｜小剧场字幕试演",
+  "description": "虚构的回声巷小剧场试行无障碍字幕。暖褐卡纸与浅色纸层构成底色，杏橙突出重点，青蓝和苔绿点亮剧场道具，圆润黑体与浅投影保留手工质感。",
+  "style": "暖褐剪纸拼贴",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "纸雕舞台托起双侧字幕屏，交代小剧场试演主题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "折叠观演票引出字幕试演的四项议程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向条形图显示，加装侧屏后，字幕可见座位从 40 席增至 80 席。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四步流程串起台词整理、屏幕布置、走台核对和试演复盘。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/sustainable-earth/37009",
+      "title": "Orange Collage Sustainable Earth Slides",
+      "credit": "SlidesCarnival（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

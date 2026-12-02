@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "羊毛浸染时长实验",
+  "style": "钴蓝裁纸编辑风",
+  "description": "暖象牙纸留出阅读空间，钴蓝色面和特粗无衬线标题分配视觉重量，橙红标出序号和关键时长。柔边纸层与灰阶摄影保留手工刊物的质感。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "灰阶羊毛照片叠在钴蓝纸带上，工作室信息与主副标题沿网格排布。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四行目录对齐编号、实验环节和器具图示，右侧是毛线特写。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三根横条比较色深，右侧标出首次达到最高色深的时长与倍数。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四件器具剪影从称重排到记录色深，细线串起步骤。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://explore.wps.com/templates/paper-collage-torn-edge-google-slides-theme",
+      "title": "Torn Edge Paper Collage",
+      "credit": "WPS Office（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

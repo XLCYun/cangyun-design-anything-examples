@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "岩汀溪鱼道 · 2025 年度通行观察",
+  "style": "石墨银浮雕",
+  "description": "炭黑和石墨灰留白托住宽厚黑体，用窄幅银灰高光刻画鱼道、游鱼和观测道具。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "铸造鱼道与原创鱼尾标志引出年度观察。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "以鱼道出口断面领起观察范围，右栏列出计数口径、季度变化与记录流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "季度横条图突出第三季度的 300 次通行。全年共 800 次，下半年占 62.5%。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四级观测台依次呈现架设相机、筛选影像、复核计数和按季汇总。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/silver-chrome-3d-elements-minitheme-for-business",
+      "title": "Silver Chrome 3d Elements Minitheme for Business",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo - Terms & Conditions"
+    }
+  ]
+}

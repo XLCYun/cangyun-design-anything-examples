@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "知更鸟短程巡护",
+  "style": "暖灰手记拼贴",
+  "description": "暖灰素纸、人文无衬线和靛墨连笔营造野外手记感。自然光照片交代场景，切纸和印刷颗粒为图表与流程增加层次。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "自然光下的知更鸟照片与靛墨手写题名交错排布，交代巡护对象和日期。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四列编号与图标对应集合、巡线、记录和交表，林径照片串起页底。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向条形图列出三段路的目击次数，汇总总量、路段数和林地占比。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四个编号节点写明结伴、巡线、记录与交表，配志愿者手持记录卡的近照。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/vintage-photo-album/116315",
+      "title": "Paper Collage Vintage Photo Album",
+      "credit": "SlidesCarnival（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

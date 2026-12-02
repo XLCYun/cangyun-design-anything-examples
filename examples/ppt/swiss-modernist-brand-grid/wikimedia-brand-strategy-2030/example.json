@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "A Wikimedia brand strategy proposal for 2030",
+  "style": "瑞士网格与现代主义",
+  "description": "A brand strategy proposal for reaching the 2030 Wikimedia movement goals.",
+  "author": "XLCYun",
+  "license": "CC-BY-SA-4.0",
+  "images": [
+    {
+      "file": "images/01.jpg",
+      "caption": "Slide 10"
+    },
+    {
+      "file": "images/02.jpg",
+      "caption": "Slide 29"
+    },
+    {
+      "file": "images/03.jpg",
+      "caption": "Slide 32"
+    },
+    {
+      "file": "images/04.jpg",
+      "caption": "Slide 39"
+    },
+    {
+      "file": "images/05.jpg",
+      "caption": "Slide 48"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_Wikimedia_brand_strategy_proposal_for_2030.pdf",
+      "title": "A Wikimedia brand strategy proposal for 2030",
+      "credit": "Wolff Olins / Wikimedia Foundation（ZMcCune (WMF) 上传）。原样转载，未作改动。",
+      "license": "CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+    }
+  ]
+}

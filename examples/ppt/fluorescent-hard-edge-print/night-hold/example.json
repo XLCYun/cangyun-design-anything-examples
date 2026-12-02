@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "夜间抱石预约试点",
+  "style": "荧光硬边印刷",
+  "description": "暖纸白和近黑建立阅读层级，荧光黄绿突出优先时段和关键动作。宽体粗字、灰阶剪贴和硬边色块贯穿四页。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "横向抱石剪贴位于宽体单行标题下方，场馆、日期和图注在底部并排。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条编号目录配线描图标，对应时段、需求、预约和补位。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "柱状图突出晚 8 点预约需求，两项指标交代样本规模和占比。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四张流程卡串起放位、预约、签到和补位。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/neo-brutalism-modern",
+      "title": "Neo-Brutalism Modern Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

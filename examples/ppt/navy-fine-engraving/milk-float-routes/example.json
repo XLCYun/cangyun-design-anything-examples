@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "清晨送奶线",
+  "style": "藏蓝细刻",
+  "description": "墨藏蓝纤维底纹搭配暖杏金手写标题和象牙白正文。送奶车、街巷和器物用顺着形体的短细线刻画，灰孔雀青用于路线和时标。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "清晨送奶车驶向住宅门廊，左上是合作社的屋檐奶瓶标志。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "沿横向路线依次读出试点范围、停靠安排、里程变化和清晨作业。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "条形图对比原路线 12 公里和试点线 8 公里，标出 33% 的里程降幅。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "纵向时刻表列出 05:30 验货至 07:15 回收的四个步骤。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.officeplus.cn/PPT/detail/PptContent-464669/",
+      "title": "古风中国传统刺绣花样工艺刺绣艺术文化传承PPT云南少数民族刺绣",
+      "credit": "觅知网。风格灵感来源，构图与图片内容均为原创。",
+      "license": "VRF（VIP Royalty-Free，OfficePLUS 版权声明）"
+    }
+  ]
+}

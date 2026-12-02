@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "雾湾冰场｜周末租鞋试行",
+  "description": "虚构市民冰场试行预约备鞋与分流取鞋。粗墨线、半色调网点和暖白纸面衬托亮色套印，用冰鞋、鞋签和租借台细节解释各环节。",
+  "style": "复古彩印漫画",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "亮青冰鞋与纸质鞋签交叠，暖白纸面留出主副标题区。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程按两列排开，用鞋架、纸签、秒表和归还筐提示各节内容。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三根横条对比三周的等候中位数，第三周比首周少 8 分钟。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四步从按码备鞋到清洁归位，以图标和编号标明交接动作。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/comic-book",
+      "title": "Comic Book",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

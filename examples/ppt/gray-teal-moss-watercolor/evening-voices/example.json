@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "街坊合唱夜｜秋季社区排练",
+  "description": "虚构社区合唱团的秋季简报以纸白留出阅读区，灰青和苔绿的薄层水彩描绘排练物件，配合清楚的无衬线排版。",
+  "style": "灰青苔绿水彩",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "用折椅和试唱谱引出社区合唱团的秋季排练。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程介绍如何加入排练、选择声部、了解试排结果和查看秋季日期。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三次夏季试排的到场人数依次为 20、30 和 40，累计 90 人次。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "时间线列出秋季排练日期，从选择声部到邀请亲友听歌。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/woodville-free-presentation-template/4398/",
+      "title": "Nature Watercolors Slides",
+      "credit": "SlidesCarnival（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

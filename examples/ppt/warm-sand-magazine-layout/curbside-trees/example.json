@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "街角树木图鉴｜首册出版计划",
+  "description": "虚构的拾叶编辑室筹备城市树木随身图鉴。暖沙色、宋体和低饱和摄影带出纸刊质感，细线与留白贯穿导航、图表及排期。",
+  "style": "暖沙杂志版式",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "城市树木随身图鉴的首册出版计划。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个议题交代从选线到上架的发售准备。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "公园路线占 48 条候选路线的一半，列入首轮核对。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "时间线呈现从外业记录到门店上架的四个月排期。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/fashion-magazine-business-plan/32366",
+      "title": "Fashion Magazine Business Slides",
+      "credit": "SlidesCarnival（个人设计者未明确）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

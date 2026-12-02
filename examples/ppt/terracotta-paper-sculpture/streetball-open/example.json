@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "榆桥三人篮球赛 · 周末赛程",
+  "style": "赤陶纸雕球场",
+  "description": "暖纸白搭配赤陶红和灰蓝绿。错开的纸边、矿物颜料颗粒和短阴影形成浅浮雕，手写标题呼应社区赛事海报。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "两名纸雕球员在榆桥半场对峙，封面列出比赛日期和赛事署名。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "号码贴、半场、晋级箭头和奖杯依次提示报到、小组赛、晋级与决赛。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四格赤陶和一格灰蓝绿对照两天的比赛量，周六安排了 15 场中的 12 场。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "五个节点串起两天的签到、开球与决赛时间。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.aippt.cn/template/ppt/detail/646330.html",
+      "title": "敦煌舞韵插画风PPT",
+      "credit": "AiPPT 模板广场（创作者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ]
+}

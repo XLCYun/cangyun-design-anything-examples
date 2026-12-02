@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "社区图书馆预约书柜自助取书试点",
+  "style": "橄榄绿水彩绘本",
+  "description": "以暖白纤维纸为底，用深橄榄绿手写感粗体、苔绿和栗棕水彩塑造画面。蜜金和陶红突出书脊、门闩与数据，局部干笔描出木纹和纸边。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "读者从图书馆门厅的预约书柜取书，封面列出试点名称、汇报人和日期。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "书堆和木柜门闩旁，四个图标依次引出试点缘由、书柜设置、初步结果和取书步骤。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三周取书量从 40 单升至 120 单，右侧列出 240 单、65% 在服务台关闭后完成和 2 分钟中位取书时间。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四幅插画串起线上预约、接收验证码、开柜和取书关门，并标出 48 小时取书期限。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/hand-drawn-gnome-house-storybook",
+      "title": "Hand-Drawn Gnome House Storybook",
+      "credit": "Slidesgo（设计者未单列）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo Terms & Conditions（模板使用许可）"
+    }
+  ]
+}

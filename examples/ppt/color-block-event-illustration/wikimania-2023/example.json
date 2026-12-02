@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Wikimania 2023 presentation template",
+  "style": "波普漫画与高饱和色块",
+  "description": "Official Wikimania 2023 presentation template",
+  "author": "XLCYun",
+  "license": "CC-BY-SA-4.0",
+  "images": [
+    {
+      "file": "images/01.jpg",
+      "caption": "Slide 6"
+    },
+    {
+      "file": "images/02.jpg",
+      "caption": "Slide 12"
+    },
+    {
+      "file": "images/03.jpg",
+      "caption": "Slide 22"
+    },
+    {
+      "file": "images/04.jpg",
+      "caption": "Slide 26"
+    },
+    {
+      "file": "images/05.jpg",
+      "caption": "Slide 46"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Wikimania_2023_presentation_template.pdf",
+      "title": "Wikimania 2023 presentation template",
+      "credit": "Wikimedia Foundation（插画 Wasi'ah Naila Rahmah、Adien Gunarta）。原样转载，未作改动。",
+      "license": "CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "柳湾湿地木栈道修复计划",
+  "style": "暖底剪纸海报",
+  "description": "奶白底衬出粗标题和深色轮廓，浅黄及少量粉、蓝、橙色标出图表和日期。照片与硬边纸影把现场质感延续到文字和数据页。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "清晨的木栈道照片交代修复现场，左侧粗字呈现项目名。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程对齐编号与标题，各配一个图标。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "四段待修长度共 200 米，湾道与观景台合计占 70%。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "木栈道式双线串起踏勘到重新开放的四个日期。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgo.com/theme/neo-brutalist-style-business-basic-template",
+      "title": "Neo Brutalist Style - Business Basic Template",
+      "credit": "Slidesgo。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Slidesgo Terms of use"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

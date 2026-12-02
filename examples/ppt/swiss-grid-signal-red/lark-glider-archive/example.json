@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "云雀号滑翔机档案",
+  "style": "瑞士网格与信号红",
+  "description": "以白底、粗体无衬线标题和信号红建立信息层级，用同一套对齐线组织纪实风格摄影、导览图标、数据和年代。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "木制机翼与展名并置，带出档案展的主角。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个带编号的图标模块对应展览入口。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三类馆藏共 60 件，照片占一半。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "四个年份串起云雀号从建造到展出的经历。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://ppt-design.com/themes/swiss-grid-swiss-style-theme-25",
+      "title": "Swiss Grid Theme",
+      "credit": "PPT-Design（页面元数据署名 Andrew Mounir）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "License Agreement"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

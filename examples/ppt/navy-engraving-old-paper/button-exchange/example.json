@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "旧衣纽扣交换试点",
+  "style": "墨蓝线刻与旧纸印刷",
+  "description": "墨蓝底衬出暖象牙色版画，高窄粗体标题配旧印刷质感的衬线小字。交叉排线集中在器物上，为图表与流程留出阅读空间。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "布料和三枚线刻纽扣置于墨蓝底，配暖象牙色标题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条编号目录沿共同基线排列，配收件袋、分类盘、计数表和针线图示。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三根条形对比模拟收件量，列出总量、平面纽扣数量及占比。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "收件、检查、分拣和选配串起一枚纽扣的交换路径。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://deckgist.com/en/templates/history-background-for-slides-archive-harbor-kit",
+      "title": "History Background for Slides with Archive Frames and Engraved Harbor Scenes",
+      "credit": "Deckgist（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

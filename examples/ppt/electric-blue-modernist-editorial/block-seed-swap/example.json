@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "巷口种子交换站",
+  "style": "电蓝现代主义编辑排版",
+  "description": "用暖纸白、墨黑和电蓝区分信息层级，对齐网格和粗体无衬线标题组织内容。黑白摄影交代现场，细线和实色几何标出图表刻度与流程。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "暖纸白与黑白种子工作台照片并置，电蓝色块标出虚构主办机构。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个线描图标引导读者了解备种、选点、试办结果和交换流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "比较四个点位的交换量，东门点位占试办总量的三分之一。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "五个节点说明志愿者如何从选点走到记录交换量。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/swiss-style",
+      "title": "Swiss Style Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

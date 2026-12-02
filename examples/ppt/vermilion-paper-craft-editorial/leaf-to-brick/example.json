@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "落叶铺装砖试验",
+  "style": "朱红纸艺编辑风",
+  "description": "宽厚的朱红衬线标题与炭黑无衬线正文拉开层级。暖米白底留出阅读空间，粉桃和梅紫给手工插画分层。刷痕、纸边和压印集中在物料图中，数据和流程保留清晰基线。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "居中的朱红标题下，三块带植物纤维的砖样横向排开。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程沿基线展开，步道、扫集篮、手压模和样砖为章节定位。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横条图显示落叶去向，两项大字指标概括收集量和制砖数量。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四幅裁纸插画呈现从扫集落叶到检查砖角的步骤。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://deckgist.com/en/templates/graphic-design-creative-direction-presentation-template",
+      "title": "Graphic Design Presentation Template for Creative Direction",
+      "credit": "Deckgist（发布方，设计者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "未明确"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

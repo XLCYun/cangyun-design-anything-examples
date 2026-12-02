@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "河湾公共饮水站",
+  "style": "暖纸墨黑编辑风",
+  "description": "暖纸底、无衬线字与开放网格承载市政项目内容。细线插画说明设施用途，朱红点出阅读重点，深底末页收束从选址到开放的步骤。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "饮水站线描展示如何用灌装龙头给水瓶补水。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程用两列网格和设施相关图标交代试点内容。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "横向点图比较三处站点首周用量，配三项试点指标。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四个节点串联选址、安装、检查和开放。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/SlideSpeak/presentation-design-prompts/tree/main/prompts/basel",
+      "title": "Basel",
+      "credit": "SlideSpeak。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "小批次味噌熟成盲品试验",
+  "style": "莓粉纸刊",
+  "description": "粗黑标题、莓粉印色和微颗粒纸面营造纸刊质感，稳定网格与浅色留白承载目录、试验数据和时间线。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "陶罐和味噌的静物拼贴配莓粉、薄荷绿与粗黑标题。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四格目录以豆粒、陶罐、试吃杯和记号图案串起试验。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "盲品结果显示，8 周样品获得 20 票中的 12 票。"
+    },
+    {
+      "file": "images/04-timeline.webp",
+      "caption": "四个时间节点串起错峰开批和同场盲品。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/editorial-design-portfolio/127693",
+      "title": "Y2k Retro Editorial Design Portfolio Slides",
+      "credit": "SlidesCarnival（发布方，作者未署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

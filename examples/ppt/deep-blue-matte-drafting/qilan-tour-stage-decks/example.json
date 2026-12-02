@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "巡演台板调度方案",
+  "description": "虚构的现场制作组为三站巡演调度台板。深蓝哑光底衬托浅蓝工程线稿，暖黄标出用量峰值和搭建位置，分段条形与引线标注组织数据和流程。",
+  "style": "深蓝哑光制图风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "通栏俯视图展示主台、伸出段和可拼接台板，下方列出巡演主题与制作组。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四项议程依次介绍库存、场馆、备用和搭建。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "三馆分别需要 60、80 和 100 块台板，120 块库存逐站复用，峰值场还可留 20 块备用。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四处编号标注依次说明分垛、分批卸车、铺设主台和补齐边位。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidesgratis.org/template/science-and-physics-blueprint/",
+      "title": "Science and physics blueprint",
+      "credit": "SlidesGratis。风格灵感来源，构图与图片内容均为原创。",
+      "license": "License and terms of use"
+    }
+  ]
+}

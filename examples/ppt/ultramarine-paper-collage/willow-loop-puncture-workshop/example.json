@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "柳环街区自行车补胎实训",
+  "style": "群青纸墨拼版",
+  "description": "暖米白纸纤维衬出墨黑和群青的反差，窄身粗标题、利落小字和修理台物件的网点插画保留印刷手感。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "墨黑窄字与内胎网点图并置，洋红补片点出修补位置。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四个器物图示串起认识工具、观看示范、动手和练习对照。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "同一批 20 名骑行者中，独立补胎人数从 10 增至 15，完成率提高 25 个百分点。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "四件群青剪影串起撬胎、找漏、贴补片和复装检查。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/90s-retro-editorial",
+      "title": "90s Retro Editorial Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "All rights reserved"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

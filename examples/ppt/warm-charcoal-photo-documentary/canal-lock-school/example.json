@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "运河船闸运维培训",
+  "style": "暖炭实景",
+  "description": "以暖白和暖炭黑交替组织页面，用低饱和写实摄影呈现船闸的锈蚀钢板、混凝土水痕与静水。无衬线标题搭配宋体说明，灰沙细线和灰苔绿标记区分阅读层级。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "上方晨雾留出课程信息区，暖光照亮下方的钢闸门和水面。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "船闸全景贯穿目录，四个图标引出闸区识读、实操安排、巡检交接与班组演练。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "每格代表 15 分钟，三项实操共 90 分钟，其中 45 分钟用于闸门联动。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "流程线串起查台账、走闸区、记结果和交接签字四步。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidemembers.com/ja_JP/view/PPT-Templates/%E4%BC%9D%E7%B5%B1%E8%8C%B6-%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3ppt-18557",
+      "title": "伝統茶 ビジネスプレゼンテーションPPT",
+      "credit": "Slide Members（页面署名）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Personal and commercial use（Slide Members）"
+    }
+  ]
+}

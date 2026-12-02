@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "社区陶窑共享烧制排期",
+  "style": "鼠尾草绿手绘印刷",
+  "description": "用灰鼠尾草绿和深橄榄棕铺出带细颗粒的旧纸底，搭配柔角粗衬线标题、细墨线与短排线插画，局部用旧纸黄和陶橘提亮。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "砖窑剖面露出层板、陶器和装载托盘，引出九月共享烧制试行。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "工坊排期墙旁列出开炉日、窑位容量、预约步骤和取件时段。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "条形图比较周二、周四和周六的窑位，显示周六占每周 24 个窑位的一半。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "阶梯式动线串起申请、确认、送件、烧制冷却和取件，右侧取件架标出终点。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.slidescarnival.com/template/cute-fairy-tale-storybook/59473",
+      "title": "Vintage Fairy Tale Storybook Slides",
+      "credit": "SlidesCarnival（页面署名 Mervin Lance，设计者未单列）。风格灵感来源，构图与图片内容均为原创。",
+      "license": "Creative Commons License Attribution 4.0 International"
+    }
+  ]
+}

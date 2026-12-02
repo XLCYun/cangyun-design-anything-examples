@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "骑到就停｜榆湾集市自行车寄存试点",
+  "description": "虚构的榆湾集市回顾自行车寄存试点。玫粉、荧光黄绿、电光蓝和墨绿轮流铺满页面，特粗几何字、平涂插画和统一的边距串起四页。",
+  "style": "高饱和平涂几何风",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "玫粉封面用一辆几何自行车介绍榆湾集市的寄存试点。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "荧光黄绿底上的四项议程依次介绍试点缘起、场地安排、寄存数据和服务流程。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "蓝底折线图呈现四周寄存量，第四周达到 120 辆，是首周的四倍。"
+    },
+    {
+      "file": "images/04-process.webp",
+      "caption": "墨绿底的四步流程从西门交车开始，到核对号牌并领回自行车结束。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidespeak.co/slide-design-prompts/prompts/wrapped",
+      "title": "Wrapped · Northstar Support",
+      "credit": "SlideSpeak。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ]
+}

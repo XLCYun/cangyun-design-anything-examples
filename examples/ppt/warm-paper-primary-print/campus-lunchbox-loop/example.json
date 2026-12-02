@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "校园循环餐盒试点",
+  "style": "暖纸原色印刷",
+  "description": "宽厚的几何无衬线标题、暖纸细纹和克制的原色建立层级。高反差黑白实物与平涂几何形成材质差异，稳定的对齐线串起封面和信息页。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "暖纸留白配宽体标题，黑白餐盒摄影与金黄底块形成视觉重心。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "钴蓝底上排列四行暖白目录，配餐台物件图示。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "朱红柱显示四周回收率，三项指标列出样本规模、整体回收率和首末周变化。"
+    },
+    {
+      "file": "images/04-flow.webp",
+      "caption": "四个餐台物件随朱红箭头排成双行闭环，补货后回到下一轮借出。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://meggystudio.com/templates/bauhaus",
+      "title": "Bauhaus Pitch Deck PowerPoint Template",
+      "credit": "MEGGYSTUDIO。风格灵感来源，构图与图片内容均为原创。",
+      "license": "All rights reserved"
+    }
+  ],
+  "prompt": "prompt.txt"
+}

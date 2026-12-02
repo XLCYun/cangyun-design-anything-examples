@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "Cyberpunk City Pitch Deck",
+  "style": "暗色科技与霓虹",
+  "description": "a neon presentation system created for ambitious technology stories",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01.jpg",
+      "caption": "violet, blue, and pink skyline"
+    },
+    {
+      "file": "images/02.jpg",
+      "caption": "city transit map"
+    },
+    {
+      "file": "images/03.jpg",
+      "caption": "three product advantages"
+    },
+    {
+      "file": "images/04.jpg",
+      "caption": "four glowing milestones"
+    },
+    {
+      "file": "images/05.jpg",
+      "caption": "luminous skyline"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://ppttemplate.ai/templates/cyberpunk-city-pitch-deck",
+      "title": "Cyberpunk City Pitch Deck",
+      "credit": "Templates by ppttemplate.ai (CC BY 4.0)。原样转载，未作改动。",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/example.schema.json",
+  "title": "桤木岭邮路纪念邮戳展",
+  "style": "原色硬边印刷",
+  "description": "暖灰白保留纸张色温，钴蓝、朱红和金黄在几何图形中标出重点。宽字面的几何无衬线、稳定的对齐轴和留白兼顾封面与数据页可读性。",
+  "author": "XLCYun",
+  "license": "CC-BY-4.0",
+  "images": [
+    {
+      "file": "images/01-cover.webp",
+      "caption": "放大的桤木岭邮票图案为虚构邮戳展开场。"
+    },
+    {
+      "file": "images/02-agenda.webp",
+      "caption": "四条编号目录串起山地邮路、藏品、数量分布和识读方法。"
+    },
+    {
+      "file": "images/03-data.webp",
+      "caption": "100 枚馆藏邮戳印记中，70 枚来自上段的岭口站和山顶站。"
+    },
+    {
+      "file": "images/04-callout.webp",
+      "caption": "四条引线标出邮戳的局名、日期、发班时段和盖销线。"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://slidespeak.co/slide-design-prompts/prompts/bauhaus",
+      "title": "Bauhaus",
+      "credit": "SlideSpeak。风格灵感来源，构图与图片内容均为原创。",
+      "license": "MIT License"
+    }
+  ],
+  "prompt": "prompt.txt"
+}
